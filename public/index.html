@@ -1981,7 +1981,7 @@ svg.ic{
     // Nutrición & Suplementos
     { id:'p-best-coco', cat:'suplementos', catLabel:'Nutrición Proteica', n:'Barra Proteica B3ST! Coco (bnb brands)', desc:'Barra proteica nutricional 20g proteína sabor Coco.', precio:4500, img:'/images/barra-bestcoco.png' },
     { id:'p-best-caramel', cat:'suplementos', catLabel:'Nutrición Proteica', n:'Barra Proteica B3ST! Salted Caramel (bnb brands)', desc:'Barra proteica nutricional 20g proteína sabor Salted Caramel.', precio:4500, img:'/images/barra-bestcaramel.png' },
-    { id:'p-omega3-max', cat:'suplementos', catLabel:'Suplementación', n:'Pack x 2 Omega 3 Max (1000 EPA / 500 DHA)', desc:'Certificación IFOS. Alta pureza y concentración de ácidos grasos esenciales.', precio:42000 },
+    { id:'p-omega3-max', cat:'suplementos', catLabel:'Suplementación', n:'Pack x 2 Omega 3 Max (1000 EPA / 500 DHA)', desc:'Certificación IFOS. Alta pureza y concentración de ácidos grasos esenciales.', precio:42000, img:'https://innovanaturals.com.ar/wp-content/uploads/2023/11/omega-3-max-combo-x2.jpg' },
     { id:'p-yerba-gran-comision', cat:'suplementos', catLabel:'Bienestar', n:'Yerba La Gran Comisión x 500gr', desc:'Yerba mate natural de calidad superior y estacionamiento natural.', precio:3800 },
 
     // Línea Cosmética (The Glow Factor)
@@ -2022,7 +2022,9 @@ svg.ic{
               precio: p.price,
               stock: p.stock,
               outOfStock: p.outOfStock || p.stock <= 0,
-              img: p.imageUrl || null
+              img: (p.imageUrl && p.imageUrl.includes('IMG-20250213-WA0006.jpg'))
+                ? 'https://innovanaturals.com.ar/wp-content/uploads/2023/11/omega-3-max-combo-x2.jpg'
+                : (p.imageUrl || null)
             };
           });
           renderProductos();

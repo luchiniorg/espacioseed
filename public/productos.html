@@ -262,7 +262,9 @@ footer{text-align:center;padding:24px 20px;font-size:13px;color:var(--tinta-suav
                 precio: p.price,
                 stock: p.stock,
                 outOfStock: p.outOfStock || p.stock <= 0,
-                img: p.imageUrl || null
+                img: (p.imageUrl && p.imageUrl.includes('IMG-20250213-WA0006.jpg'))
+                  ? 'https://innovanaturals.com.ar/wp-content/uploads/2023/11/omega-3-max-combo-x2.jpg'
+                  : (p.imageUrl || null)
               };
             });
             renderProductos();

@@ -305,7 +305,7 @@ const INITIAL_PRODUCTS = [
     { slug: 'p-pet-line', category: 'bienestar', categoryLabel: 'CBD & Mascotas', name: 'Aceite Pet Line (CBD para Mascotas)', description: 'Formulación especial de CBD para el bienestar y calma de mascotas.', price: 28000, stock: 10, isVisible: true, imageUrl: 'https://simpleaceite.com/wp-content/uploads/2023/08/Pet-Line.png' },
     { slug: 'p-best-coco', category: 'suplementos', categoryLabel: 'Nutrición Proteica', name: 'Barra Proteica B3ST! Coco (bnb brands)', description: 'Barra proteica nutricional 20g proteína sabor Coco.', price: 4500, stock: 10, isVisible: true, imageUrl: '/images/barra-bestcoco.png' },
     { slug: 'p-best-caramel', category: 'suplementos', categoryLabel: 'Nutrición Proteica', name: 'Barra Proteica B3ST! Salted Caramel (bnb brands)', description: 'Barra proteica nutricional 20g proteína sabor Salted Caramel.', price: 4500, stock: 10, isVisible: true, imageUrl: '/images/barra-bestcaramel.png' },
-    { slug: 'p-omega3-max', category: 'suplementos', categoryLabel: 'Suplementación', name: 'Pack x 2 Omega 3 Max (1000 EPA / 500 DHA)', description: 'Certificación IFOS. Alta pureza y concentración de ácidos grasos esenciales.', price: 42000, stock: 10, isVisible: true, imageUrl: 'https://innovanaturals.com.ar/wp-content/uploads/2023/11/IMG-20250213-WA0006.jpg' },
+    { slug: 'p-omega3-max', category: 'suplementos', categoryLabel: 'Suplementación', name: 'Pack x 2 Omega 3 Max (1000 EPA / 500 DHA)', description: 'Certificación IFOS. Alta pureza y concentración de ácidos grasos esenciales.', price: 42000, stock: 10, isVisible: true, imageUrl: 'https://innovanaturals.com.ar/wp-content/uploads/2023/11/omega-3-max-combo-x2.jpg' },
     { slug: 'p-yerba-gran-comision', category: 'suplementos', categoryLabel: 'Bienestar', name: 'Yerba La Gran Comisión x 500gr', description: 'Yerba mate natural de calidad superior y estacionamiento natural.', price: 3800, stock: 10, isVisible: true, imageUrl: 'https://d22fxaf9t8d39k.cloudfront.net/306c97880d9ef599258831b77bd4af74509af89c72d2b1adfce8ee46c6566b5a32002.jpg' },
     { slug: 'p-rose-toner', category: 'dermocosmetica', categoryLabel: 'The Glow Factor', name: 'Rosé Toner', description: 'Tónico facial equilibrante e hidratante con extractos botánicos.', price: 22000, stock: 10, isVisible: true, imageUrl: 'https://theglowfactor.com/cdn/shop/files/0037_5._Rose_CHECK_18b56828-dbcf-42cb-a419-7637a7286c57.jpg' },
     { slug: 'p-c-bright-oil', category: 'dermocosmetica', categoryLabel: 'The Glow Factor', name: 'C Bright Oil', description: 'Aceite facial iluminador y antioxidante con Vitamina C.', price: 34000, stock: 10, isVisible: true, imageUrl: 'https://theglowfactor.com/cdn/shop/files/0031_11._C_Bright_Oil_CHECK.jpg' },
@@ -365,6 +365,16 @@ app.get('/api/products', async (c) => {
                 list = await db.select().from(schema.products).where(eq(schema.products.isVisible, true));
             }
         }
+        // Auto-corregir URL antigua de Omega 3 Max si aún está en D1
+        for (const p of list) {
+            if (p.slug === 'p-omega3-max' && p.imageUrl?.includes('IMG-20250213-WA0006.jpg')) {
+                const newOmegaUrl = 'https://innovanaturals.com.ar/wp-content/uploads/2023/11/omega-3-max-combo-x2.jpg';
+                p.imageUrl = newOmegaUrl;
+                await db.update(schema.products)
+                    .set({ imageUrl: newOmegaUrl, updatedAt: new Date().toISOString() })
+                    .where(eq(schema.products.id, p.id));
+            }
+        }
         const productsFormatted = list.map(p => ({
             ...p,
             outOfStock: p.stock <= 0
@@ -384,6 +394,15 @@ app.get('/api/admin/products', async (c) => {
         if (list.length === 0) {
             await db.insert(schema.products).values(INITIAL_PRODUCTS);
             list = await db.select().from(schema.products);
+        }
+        for (const p of list) {
+            if (p.slug === 'p-omega3-max' && p.imageUrl?.includes('IMG-20250213-WA0006.jpg')) {
+                const newOmegaUrl = 'https://innovanaturals.com.ar/wp-content/uploads/2023/11/omega-3-max-combo-x2.jpg';
+                p.imageUrl = newOmegaUrl;
+                await db.update(schema.products)
+                    .set({ imageUrl: newOmegaUrl, updatedAt: new Date().toISOString() })
+                    .where(eq(schema.products.id, p.id));
+            }
         }
         let filtered = list;
         if (search) {
