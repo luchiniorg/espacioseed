@@ -1302,7 +1302,7 @@ svg.ic{
 
     <div class="prod-ver-mas-wrap" data-reveal style="text-align:center; margin-top:32px;">
       <a href="/productos" class="btn btn-primario">
-        Ver catálogo completo (22 productos)
+        <span id="catalog-count-label">Ver catálogo completo</span>
         <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg>
       </a>
     </div>
@@ -2036,6 +2036,11 @@ svg.ic{
   }
 
   function renderProductos(){
+    var countLabel = $('#catalog-count-label');
+    if (countLabel) {
+      var total = PRODUCTOS.length;
+      countLabel.textContent = 'Ver catálogo completo (' + total + (total === 1 ? ' producto)' : ' productos)');
+    }
     var grid = $('#grid-productos');
     if (!grid) return;
     // En la home mostramos sólo 5 productos destacados
