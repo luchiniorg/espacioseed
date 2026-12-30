@@ -4,26 +4,31 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Panel de Administración & Inventario | Espacio Seed</title>
+  <meta name="theme-color" content="#3A3638">
+  <link rel="icon" type="image/png" href="/images/brand/favicon.png">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="apple-touch-icon" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/images/brand/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:wght@300;400;500;600;700&family=Zalando+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://unpkg.com/lucide@latest"></script>
   <style>
     :root {
-      --color-sage: #5b6c5c;
-      --color-sage-dark: #435244;
-      --color-beige: #cbbba0;
-      --color-beige-light: #f3ece2;
-      --color-dark: #121614;
-      --color-cream: #faf9f6;
+      --color-sage: #3A3638;
+      --color-sage-dark: #282526;
+      --color-beige: #CEBAFE;
+      --color-beige-light: rgba(206, 186, 254, 0.35);
+      --color-dark: #3A3638;
+      --color-cream: #F7F4F0;
       --color-white: #ffffff;
-      --color-red: #d9534f;
-      --color-green: #2e7d32;
+      --color-electric: #AFFEB0;
+      --color-electric-hover: #96F398;
+      --color-vison: #998A90;
+      --color-red: #FF8271;
+      --color-green: #225426;
 
-      --font-heading: 'Cormorant Garamond', serif;
-      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-heading: 'Zalando Sans Expanded', system-ui, sans-serif;
+      --font-body: 'Zalando Sans', system-ui, sans-serif;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -38,12 +43,13 @@
     }
 
     header {
-      background-color: var(--color-white);
-      border-bottom: 1px solid rgba(91, 108, 92, 0.15);
+      background-color: var(--color-dark);
+      border-bottom: 1px solid rgba(247, 244, 240, 0.12);
       padding: 1rem 2rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 1rem;
     }
 
     .brand-logo {
@@ -51,32 +57,31 @@
       align-items: center;
       gap: 0.75rem;
       text-decoration: none;
-      color: var(--color-dark);
+      color: var(--color-white);
     }
 
-    .brand-title {
-      font-family: var(--font-heading);
-      font-size: 1.4rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      font-weight: 600;
+    .brand-logo img {
+      height: 30px;
+      width: auto;
+      object-fit: contain;
     }
 
     .badge-admin {
-      background-color: var(--color-beige);
+      background-color: var(--color-electric);
       color: var(--color-dark);
-      padding: 0.25rem 0.75rem;
-      border-radius: 20px;
-      font-size: 0.75rem;
+      padding: 0.4rem 0.95rem;
+      border-radius: 999px;
+      font-family: var(--font-heading);
+      font-size: 0.68rem;
       font-weight: 600;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
     }
 
     /* Tabs Navigation */
     .tabs-nav {
       background-color: var(--color-white);
-      border-bottom: 1px solid rgba(91, 108, 92, 0.12);
+      border-bottom: 1px solid rgba(58, 54, 56, 0.12);
       display: flex;
       justify-content: center;
       gap: 1rem;
@@ -85,10 +90,12 @@
 
     .tab-btn {
       padding: 1rem 1.5rem;
-      font-family: inherit;
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: #666;
+      font-family: var(--font-heading);
+      font-size: 0.78rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      font-weight: 500;
+      color: #776E72;
       background: none;
       border: none;
       border-bottom: 3px solid transparent;
@@ -100,12 +107,13 @@
     }
 
     .tab-btn:hover {
-      color: var(--color-sage);
+      color: var(--color-dark);
     }
 
     .tab-btn.active {
-      color: var(--color-sage-dark);
-      border-bottom-color: var(--color-sage);
+      color: var(--color-dark);
+      font-weight: 600;
+      border-bottom-color: var(--color-dark);
     }
 
     main {
@@ -135,8 +143,10 @@
 
     .admin-header h1 {
       font-family: var(--font-heading);
-      font-size: 2.2rem;
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+      font-weight: 500;
       color: var(--color-dark);
+      margin-bottom: 0.25rem;
     }
 
     .stats-group {
@@ -147,36 +157,38 @@
 
     .stats-card {
       background-color: var(--color-white);
-      border-radius: 14px;
-      padding: 0.85rem 1.25rem;
-      border: 1px solid rgba(91, 108, 92, 0.15);
+      border-radius: 16px;
+      padding: 0.9rem 1.25rem;
+      border: 1.5px solid rgba(58, 54, 56, 0.12);
       display: flex;
       align-items: center;
       gap: 0.85rem;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+      box-shadow: 0 4px 14px rgba(58, 54, 56, 0.04);
     }
 
     .stats-icon {
       width: 40px;
       height: 40px;
-      border-radius: 50%;
-      background-color: rgba(91, 108, 92, 0.1);
-      color: var(--color-sage);
+      border-radius: 12px;
+      background-color: rgba(206, 186, 254, 0.45);
+      color: var(--color-dark);
       display: flex;
       align-items: center;
       justify-content: center;
     }
 
     .stats-info div {
-      font-size: 0.75rem;
-      color: #666;
+      font-family: var(--font-heading);
+      font-size: 0.65rem;
+      color: #776E72;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.07em;
     }
 
     .stats-info span {
-      font-size: 1.35rem;
-      font-weight: 700;
+      font-family: var(--font-heading);
+      font-size: 1.3rem;
+      font-weight: 600;
       color: var(--color-dark);
     }
 
@@ -198,18 +210,19 @@
     .search-input {
       width: 100%;
       padding: 0.85rem 1rem 0.85rem 2.8rem;
-      border: 1px solid rgba(91, 108, 92, 0.2);
-      border-radius: 12px;
+      border: 1.5px solid rgba(58, 54, 56, 0.18);
+      border-radius: 999px;
       font-size: 0.92rem;
       font-family: inherit;
       background-color: var(--color-white);
+      color: var(--color-dark);
       outline: none;
       transition: all 0.2s;
     }
 
     .search-input:focus {
-      border-color: var(--color-sage);
-      box-shadow: 0 0 0 3px rgba(91, 108, 92, 0.12);
+      border-color: var(--color-dark);
+      box-shadow: 0 0 0 3px rgba(175, 254, 176, 0.5);
     }
 
     .search-icon {
@@ -217,36 +230,40 @@
       left: 1rem;
       top: 50%;
       transform: translateY(-50%);
-      color: #888;
+      color: var(--color-vison);
     }
 
     .btn-action {
-      background-color: var(--color-sage);
-      color: var(--color-white);
+      background-color: var(--color-electric);
+      color: var(--color-dark);
       padding: 0.85rem 1.5rem;
-      border-radius: 12px;
-      border: none;
-      font-family: inherit;
-      font-size: 0.9rem;
+      border-radius: 999px;
+      border: 1.5px solid var(--color-dark);
+      font-family: var(--font-heading);
+      font-size: 0.74rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
       font-weight: 600;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 0.5rem;
-      transition: background 0.2s;
+      transition: background 0.2s, color 0.2s, transform 0.2s;
     }
 
     .btn-action:hover {
-      background-color: var(--color-sage-dark);
+      background-color: var(--color-dark);
+      color: var(--color-electric);
+      transform: translateY(-1px);
     }
 
     /* Tablas */
     .table-container {
       background-color: var(--color-white);
-      border-radius: 16px;
-      border: 1px solid rgba(91, 108, 92, 0.12);
+      border-radius: 20px;
+      border: 1.5px solid rgba(58, 54, 56, 0.12);
       overflow-x: auto;
-      box-shadow: 0 8px 25px rgba(0,0,0,0.03);
+      box-shadow: 0 8px 25px rgba(58, 54, 56, 0.04);
     }
 
     table {
@@ -257,26 +274,27 @@
 
     th {
       background-color: var(--color-cream);
-      padding: 0.9rem 1.1rem;
-      font-size: 0.78rem;
+      padding: 0.85rem 0.75rem;
+      font-family: var(--font-heading);
+      font-size: 0.65rem;
       font-weight: 600;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--color-sage-dark);
-      border-bottom: 1px solid rgba(91, 108, 92, 0.1);
+      letter-spacing: 0.06em;
+      color: var(--color-dark);
+      border-bottom: 1px solid rgba(58, 54, 56, 0.12);
       white-space: nowrap;
     }
 
     td {
-      padding: 0.85rem 1.1rem;
-      font-size: 0.88rem;
-      border-bottom: 1px solid rgba(91, 108, 92, 0.08);
-      color: #333;
+      padding: 0.8rem 0.75rem;
+      font-size: 0.86rem;
+      border-bottom: 1px solid rgba(58, 54, 56, 0.08);
+      color: var(--color-dark);
       vertical-align: middle;
     }
 
     tr:hover td {
-      background-color: rgba(91, 108, 92, 0.03);
+      background-color: rgba(247, 244, 240, 0.7);
     }
 
     .product-name {
@@ -285,9 +303,9 @@
     }
 
     .product-desc {
-      color: #666;
+      color: #776E72;
       font-size: 0.8rem;
-      max-width: 320px;
+      max-width: 230px;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -295,12 +313,12 @@
 
     .tag-cat {
       display: inline-block;
-      padding: 0.2rem 0.6rem;
-      border-radius: 12px;
-      font-size: 0.75rem;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.74rem;
       font-weight: 600;
       background-color: var(--color-beige-light);
-      color: var(--color-sage-dark);
+      color: var(--color-dark);
     }
 
     /* Quick Stock Adjustment Buttons */
@@ -313,22 +331,23 @@
     .stock-input {
       width: 65px;
       padding: 0.4rem 0.5rem;
-      border: 1px solid #ccc;
-      border-radius: 6px;
+      border: 1.5px solid rgba(58, 54, 56, 0.2);
+      border-radius: 8px;
       text-align: center;
       font-weight: 700;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
+      color: var(--color-dark);
     }
 
     .btn-stock {
       width: 32px;
       height: 32px;
-      border-radius: 6px;
-      border: 1px solid #ddd;
-      background-color: #f8f9fa;
-      color: #333;
+      border-radius: 8px;
+      border: 1px solid rgba(58, 54, 56, 0.18);
+      background-color: var(--color-cream);
+      color: var(--color-dark);
       font-weight: 700;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
@@ -337,21 +356,21 @@
     }
 
     .btn-stock:hover {
-      background-color: var(--color-sage);
-      color: white;
-      border-color: var(--color-sage);
+      background-color: var(--color-dark);
+      color: var(--color-electric);
+      border-color: var(--color-dark);
     }
 
     .btn-stock-plus {
-      background-color: #e8f5e9;
-      color: #2e7d32;
-      border-color: #c8e6c9;
+      background-color: rgba(175, 254, 176, 0.45);
+      color: var(--color-dark);
+      border-color: rgba(58, 54, 56, 0.2);
     }
 
     .btn-stock-minus {
-      background-color: #ffebee;
-      color: #c62828;
-      border-color: #ffcdd2;
+      background-color: rgba(255, 130, 113, 0.22);
+      color: #822016;
+      border-color: rgba(255, 130, 113, 0.5);
     }
 
     /* Badges de Estado */
@@ -359,25 +378,25 @@
       display: inline-flex;
       align-items: center;
       gap: 0.35rem;
-      padding: 0.25rem 0.65rem;
-      border-radius: 20px;
-      font-size: 0.78rem;
+      padding: 0.28rem 0.72rem;
+      border-radius: 999px;
+      font-size: 0.76rem;
       font-weight: 600;
     }
 
     .badge-disponible {
-      background-color: #e8f5e9;
-      color: #2e7d32;
+      background-color: rgba(175, 254, 176, 0.55);
+      color: var(--color-dark);
     }
 
     .badge-sin-stock {
-      background-color: #ffebee;
-      color: #c62828;
+      background-color: rgba(255, 130, 113, 0.3);
+      color: #822016;
     }
 
     .badge-oculto {
-      background-color: #f5f5f5;
-      color: #757575;
+      background-color: #EAE6E3;
+      color: #776E72;
     }
 
     /* Switch Toggle */
@@ -398,7 +417,7 @@
       position: absolute;
       cursor: pointer;
       top: 0; left: 0; right: 0; bottom: 0;
-      background-color: #ccc;
+      background-color: #D2CCC9;
       transition: .3s;
       border-radius: 24px;
     }
@@ -414,18 +433,21 @@
     }
 
     input:checked + .slider {
-      background-color: var(--color-sage);
+      background-color: var(--color-dark);
     }
 
     input:checked + .slider:before {
       transform: translateX(20px);
+      background-color: var(--color-electric);
     }
 
     /* Modal Form */
     .modal-overlay {
       position: fixed;
       inset: 0;
-      background-color: rgba(0,0,0,0.5);
+      background-color: rgba(58, 54, 56, 0.55);
+      -webkit-backdrop-filter: blur(4px);
+      backdrop-filter: blur(4px);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -442,11 +464,12 @@
 
     .modal {
       background-color: var(--color-white);
-      border-radius: 20px;
+      border: 1.5px solid var(--color-dark);
+      border-radius: 24px;
       padding: 2rem;
       width: 100%;
       max-width: 520px;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+      box-shadow: 0 20px 40px rgba(58, 54, 56, 0.22);
     }
 
     .modal-header {
@@ -458,7 +481,8 @@
 
     .modal-header h3 {
       font-family: var(--font-heading);
-      font-size: 1.8rem;
+      font-size: 1.35rem;
+      font-weight: 500;
     }
 
     .form-group {
@@ -467,7 +491,10 @@
 
     .form-group label {
       display: block;
-      font-size: 0.85rem;
+      font-family: var(--font-heading);
+      font-size: 0.7rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
       font-weight: 600;
       margin-bottom: 0.4rem;
       color: var(--color-dark);
@@ -476,35 +503,35 @@
     .form-control {
       width: 100%;
       padding: 0.75rem 1rem;
-      border: 1px solid #ccc;
-      border-radius: 10px;
+      border: 1.5px solid rgba(58, 54, 56, 0.2);
+      border-radius: 12px;
       font-family: inherit;
       font-size: 0.9rem;
+      color: var(--color-dark);
     }
 
     .form-control:focus {
       outline: none;
-      border-color: var(--color-sage);
+      border-color: var(--color-dark);
+      box-shadow: 0 0 0 3px rgba(175, 254, 176, 0.45);
     }
 
     footer {
       text-align: center;
       padding: 2rem;
-      color: #777;
+      color: #776E72;
       font-size: 0.85rem;
       margin-top: 3rem;
+      background-color: var(--color-white);
+      border-top: 1px solid rgba(58, 54, 56, 0.1);
     }
   </style>
 </head>
 <body>
 
   <header>
-    <a href="/" class="brand-logo">
-      <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M50 5 C25 25 15 50 50 95 C85 50 75 25 50 5 Z" stroke="#5b6c5c" stroke-width="4" fill="none"/>
-        <path d="M50 25 C38 40 42 60 50 75 C58 60 62 40 50 25 Z" fill="#5b6c5c" opacity="0.85"/>
-      </svg>
-      <span class="brand-title">Espacio Seed</span>
+    <a href="/" class="brand-logo" aria-label="Espacio Seed, inicio">
+      <img src="/images/brand/espacio-seed-blanco.png" alt="Espacio Seed">
     </a>
     <span class="badge-admin">Panel Backoffice</span>
   </header>
@@ -541,7 +568,7 @@
             </div>
           </div>
           <div class="stats-card">
-            <div class="stats-icon" style="color: #2e7d32; background-color: #e8f5e9;">
+            <div class="stats-icon" style="color: #3A3638; background-color: #AFFEB0;">
               <i data-lucide="check-circle" style="width:20px; height:20px;"></i>
             </div>
             <div class="stats-info">
@@ -550,7 +577,7 @@
             </div>
           </div>
           <div class="stats-card">
-            <div class="stats-icon" style="color: #c62828; background-color: #ffebee;">
+            <div class="stats-icon" style="color: #822016; background-color: rgba(255, 130, 113, 0.32);">
               <i data-lucide="alert-triangle" style="width:20px; height:20px;"></i>
             </div>
             <div class="stats-info">
@@ -1171,7 +1198,8 @@
       }, 250);
     });
 
-    // Iniciar con Inventario cargado
+    // Renderizar íconos estáticos e iniciar con Inventario cargado
+    if (window.lucide) lucide.createIcons();
     fetchProducts();
   </script>
 </body>

@@ -5,77 +5,96 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Espacio Seed | Medicina integrativa en Rosario</title>
 <meta name="description" content="Espacio Seed · Medicina integrativa en Rosario. Buscamos el origen de tus síntomas para construir un bienestar real y duradero. Callao 1281 PB. Consultas presenciales y online.">
-<meta name="theme-color" content="#FAF6F1">
+<meta name="theme-color" content="#3A3638">
+<link rel="icon" type="image/png" href="/images/brand/favicon.png">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/images/brand/favicon.png">
 <meta property="og:title" content="Espacio Seed — Tu transformación empieza en la raíz">
 <meta property="og:description" content="Medicina integrativa en Rosario. Dermatología, nutrición y bienestar, con encuentros de una hora.">
 <meta property="og:type" content="website">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playwrite+AR:wght@300;400&family=Zalando+Sans+Expanded:wght@300;400;500;600;700&family=Zalando+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="/images/hero.jpg" fetchpriority="high">
 
 <style>
 /* ============================================================
-   ESPACIO SEED · Sistema de diseño
-   Paleta 70% lino/arena · 20% verde · 10% terracota
-   El terracota nunca decora: si algo es terracota, se toca.
+   ESPACIO SEED · Sistema de identidad (Versión clara — Suria Estudio)
+   Principales: Tierra húmeda #3A3638 · Gris sombra #F7F4F0 · Blanco #FFFFFF · Verde eléctrico #AFFEB0
+   Secundarios: Lila vibrante #CEBAFE · Visón #998A90 · Amarillo #EBFC86 · Coral #FF8271
+   Tipografía: Zalando Sans Expanded (titulares) · Zalando Sans (cuerpo) · Playwrite AR (acentos)
    ============================================================ */
 :root{
-  --verde:#2E3B33;        /* primario */
-  --verde-2:#3B4A41;
-  --arena:#C98A6B;        /* acento — solo interactivo */
-  --terracota:#8C5A3C;    /* links, hover */
-  --salvia:#9AAE9F;       /* secundario */
-  --lino:#FAF6F1;         /* fondo base */
-  --arena-clara:#EFE5DA;  /* fondo alterno */
-  --tinta:#232925;        /* texto */
-  --tinta-media:#4A5049;
-  --tinta-suave:#6B7169;  /* texto secundario */
-  --wa:#25D366;
-  --disponible:#7FB069;
+  --tierra:#3A3638;         /* primario oscuro */
+  --tierra-2:#4B4649;
+  --gris-sombra:#F7F4F0;    /* fondo base */
+  --blanco:#FFFFFF;         /* fondo alterno / superficies */
+  --verde-el:#AFFEB0;       /* acento principal — CTAs */
+  --verde-el-h:#96F398;
+  --lila:#CEBAFE;           /* acento secundario */
+  --vison:#998A90;          /* neutro medio */
+  --amarillo:#EBFC86;       /* detalle cálido */
+  --coral:#FF8271;          /* alerta / acento */
 
-  --serif:'Marcellus',Georgia,serif;
-  --sans:'Manrope',system-ui,-apple-system,sans-serif;
+  /* Alias semánticos */
+  --verde:#3A3638;
+  --verde-2:#4B4649;
+  --arena:#AFFEB0;
+  --terracota:#3A3638;
+  --salvia:#998A90;
+  --lino:#F7F4F0;
+  --arena-clara:#EFECE7;
+  --tinta:#3A3638;
+  --tinta-media:#544E51;
+  --tinta-suave:#776E72;
+  --wa:#25D366;
+  --disponible:#AFFEB0;
+
+  --grad-lila:linear-gradient(135deg,#F7F4F0 0%,#E9DFFE 52%,#CEBAFE 100%);
+  --grad-verde:linear-gradient(135deg,#F7F4F0 0%,#DCFDDC 52%,#AFFEB0 100%);
+  --grad-vison-verde:linear-gradient(135deg,#998A90 0%,#B4D7B8 58%,#AFFEB0 100%);
+
+  --serif:'Zalando Sans Expanded',system-ui,-apple-system,sans-serif;
+  --sans:'Zalando Sans',system-ui,-apple-system,sans-serif;
+  --script:'Playwrite AR',cursive;
 
   --r-card:20px;
   --r-media:20px;
   --ease:cubic-bezier(.2,.7,.2,1);
   --spring:cubic-bezier(.34,1.56,.64,1);
-  --header-h:58px;
+  --header-h:62px;
   --safe-b:env(safe-area-inset-bottom,0px);
 }
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{
-  font-family:var(--sans);font-weight:300;font-size:16px;line-height:1.6;
-  background:var(--lino);color:var(--tinta);
+  font-family:var(--sans);font-weight:400;font-size:16px;line-height:1.6;
+  background:var(--gris-sombra);color:var(--tinta);
   -webkit-font-smoothing:antialiased;overflow-x:hidden;
 }
 img{display:block;max-width:100%}
-a{color:var(--terracota);text-decoration:none}
+a{color:var(--tierra);text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-::selection{background:rgba(201,138,107,.28)}
+::selection{background:rgba(175,254,176,.55);color:var(--tierra)}
 
 /* --- Tipografía --------------------------------------------------------- */
-h1,h2,h3,.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;line-height:1.14}
-h1{font-size:clamp(31px,8.6vw,34px)}
-h2{font-size:26px}
+h1,h2,h3,.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;line-height:1.15}
+h1{font-size:clamp(28px,7.8vw,34px);font-weight:500}
+h2{font-size:clamp(23px,6vw,28px);font-weight:400}
 .kicker{
-  font-weight:600;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--terracota);
+  font-family:var(--serif);font-weight:500;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--vison);
 }
 .micro{font-size:13px;line-height:1.6;color:var(--tinta-suave)}
 strong{font-weight:600}
 
 /* --- Layout ------------------------------------------------------------- */
 .wrap{width:100%;max-width:560px;margin:0 auto;padding:0 20px}
-section{padding:44px 0}
-.sec-lino{background:var(--lino)}
-.sec-arena{background:var(--arena-clara)}
+section{padding:48px 0}
+.sec-lino{background:var(--gris-sombra)}
+.sec-arena{background:var(--blanco)}
 
 /* --- Reveal al scroll (sólo si JS + animaciones activas) ---------------- */
 .anim-ready [data-reveal]{opacity:0;transform:translateY(14px)}
@@ -87,23 +106,24 @@ section{padding:44px 0}
 /* --- Botones ------------------------------------------------------------ */
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:9px;
-  min-height:52px;padding:16px 26px;border-radius:999px;
-  font-family:var(--sans);font-weight:600;font-size:15.5px;line-height:1;
+  min-height:50px;padding:14px 26px;border-radius:999px;
+  font-family:var(--serif);font-weight:600;font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;line-height:1;
   transition:transform .18s var(--ease),box-shadow .18s var(--ease),background .2s,border-color .2s,color .2s;
   will-change:transform;
 }
 .btn:active{transform:scale(.97)}
-.btn-primario{background:var(--verde);color:var(--lino);box-shadow:0 6px 18px rgba(46,59,51,.22)}
-.btn-primario:active{box-shadow:0 2px 8px rgba(46,59,51,.2)}
-.btn-primario:hover{box-shadow:0 10px 26px rgba(46,59,51,.3)}
-.btn-claro{background:#FDFBF8;color:var(--verde)}
+.btn-primario{background:var(--verde-el);color:var(--tierra);box-shadow:0 6px 20px rgba(58,54,56,.16)}
+.btn-primario:active{box-shadow:0 2px 8px rgba(58,54,56,.14)}
+.btn-primario:hover{background:var(--verde-el-h);box-shadow:0 10px 26px rgba(58,54,56,.22)}
+.btn-claro{background:var(--verde-el);color:var(--tierra);box-shadow:0 6px 20px rgba(0,0,0,.22)}
+.btn-claro:hover{background:var(--verde-el-h)}
 .btn-secundario{
-  background:transparent;color:var(--terracota);
-  border:1.5px solid rgba(140,90,60,.45);min-height:50px;padding:14px 24px;
+  background:transparent;color:var(--tierra);
+  border:1.5px solid var(--tierra);min-height:48px;padding:13px 24px;
 }
-.btn-secundario:hover{background:rgba(201,138,107,.12);border-color:var(--arena)}
+.btn-secundario:hover{background:var(--tierra);color:var(--gris-sombra)}
 .btn-full{width:100%}
-.btn .ic{width:18px;height:18px}
+.btn .ic{width:17px;height:17px}
 
 /* Iconos: línea 1,5 px, un solo color, nunca decorativos */
 svg.ic{
@@ -115,54 +135,54 @@ svg.ic{
 .chip{
   display:inline-flex;align-items:center;gap:6px;
   font-weight:500;font-size:12.5px;line-height:1;
-  color:var(--verde);background:var(--arena-clara);
-  border:1px solid transparent;border-radius:999px;padding:10px 13px;
+  color:var(--tierra);background:var(--gris-sombra);
+  border:1px solid rgba(58,54,56,.14);border-radius:999px;padding:10px 13px;
 }
 .chip-accion{
-  color:var(--terracota);background:transparent;
-  border-color:rgba(140,90,60,.35);
+  color:var(--tierra);background:transparent;
+  border-color:rgba(58,54,56,.35);
   transition:background .2s,border-color .2s,transform .18s var(--ease);
 }
 .chip-accion:active{transform:scale(.96)}
-.chip-accion:hover{background:rgba(201,138,107,.1);border-color:var(--arena)}
+.chip-accion:hover{background:var(--verde-el);border-color:var(--verde-el)}
 
 /* --- Tarjetas ----------------------------------------------------------- */
 .card{
-  background:var(--lino);border:1px solid rgba(46,59,51,.08);
+  background:var(--blanco);border:1px solid rgba(58,54,56,.12);
   border-radius:var(--r-card);
 }
 
 /* ============================================================
-   HEADER
+   HEADER — Versión clara del manual: barra Tierra húmeda #3A3638
    ============================================================ */
 .header{
   position:fixed;top:0;left:0;right:0;z-index:60;
   height:var(--header-h);
   display:flex;align-items:center;
-  background:rgba(250,246,241,.82);
+  background:rgba(58,54,56,.96);
   -webkit-backdrop-filter:saturate(160%) blur(14px);
   backdrop-filter:saturate(160%) blur(14px);
-  border-bottom:1px solid rgba(46,59,51,0);
+  border-bottom:1px solid rgba(247,244,240,.1);
   transition:height .3s var(--ease),background .3s,border-color .3s;
 }
-.header.compacto{height:48px;border-bottom-color:rgba(46,59,51,.09)}
+.header.compacto{height:54px;background:rgba(58,54,56,.98);border-bottom-color:rgba(247,244,240,.14)}
 .header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.marca{display:flex;align-items:center;gap:9px;color:var(--tinta)}
-.marca .semilla{width:22px;height:22px;flex:none}
-.wordmark{
-  font-family:var(--serif);font-size:19px;line-height:1;letter-spacing:.02em;
-  transition:font-size .3s var(--ease);white-space:nowrap;
-}
-.header.compacto .wordmark{font-size:16px}
+.marca{display:flex;align-items:center;gap:9px;color:var(--blanco)}
+.marca .logo-img{height:28px;width:auto;object-fit:contain;transition:height .3s var(--ease)}
+.header.compacto .marca .logo-img{height:24px}
 .header-acciones{display:flex;align-items:center;gap:10px}
-.link-turnos{font-family:var(--sans);font-weight:600;font-size:12.5px;color:var(--terracota)}
+.link-turnos{
+  font-family:var(--serif);font-weight:600;font-size:11px;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--tierra);background:var(--verde-el);padding:8px 14px;border-radius:999px;
+}
 #cta-header{display:none}
 .btn-menu{
-  width:34px;height:34px;border-radius:999px;background:var(--arena-clara);
-  display:flex;align-items:center;justify-content:center;color:var(--verde);
+  width:36px;height:36px;border-radius:999px;background:rgba(247,244,240,.12);
+  display:flex;align-items:center;justify-content:center;color:var(--gris-sombra);
   transition:transform .18s var(--ease),background .2s;
 }
 .btn-menu:active{transform:scale(.93)}
+.btn-menu:hover{background:rgba(247,244,240,.22)}
 .btn-menu .ic{width:17px;height:17px;stroke-width:1.5}
 
 /* ============================================================
@@ -171,7 +191,7 @@ svg.ic{
 .hero{padding:0;margin-top:var(--header-h)}
 .hero-media{
   position:relative;height:calc(74vh - var(--header-h));min-height:400px;max-height:560px;
-  overflow:hidden;background:linear-gradient(165deg,#E9DED2,#CDB8A6);
+  overflow:hidden;background:linear-gradient(155deg,#3A3638,#998A90);
 }
 .hero-media img{
   width:100%;height:100%;object-fit:cover;
@@ -179,23 +199,23 @@ svg.ic{
 }
 .hero-velo{
   position:absolute;inset:0;
-  background:linear-gradient(to top,rgba(35,41,37,.86) 0%,rgba(35,41,37,.66) 26%,rgba(35,41,37,.34) 48%,rgba(35,41,37,.08) 70%,transparent 100%);
+  background:linear-gradient(to top,rgba(58,54,56,.88) 0%,rgba(58,54,56,.62) 28%,rgba(58,54,56,.32) 52%,rgba(58,54,56,.12) 76%,rgba(58,54,56,.06) 100%);
 }
 .hero-texto{position:absolute;left:22px;right:22px;bottom:24px}
-.hero-texto .kicker{color:#E6D3C3;display:block;margin-bottom:10px}
-.hero-texto h1{color:#FDFBF8;margin-bottom:10px;text-wrap:balance}
+.hero-texto .kicker{color:var(--verde-el);display:block;margin-bottom:10px}
+.hero-texto h1{color:var(--blanco);margin-bottom:10px;text-wrap:balance}
 .hero-texto h1 .w{display:inline-block}
-.hero-texto p{font-size:14.5px;line-height:1.55;color:rgba(253,251,248,.88);max-width:34ch}
-.hero-accion{padding:18px 20px 6px;background:var(--lino);max-width:560px;margin:0 auto}
+.hero-texto p{font-size:14.5px;line-height:1.55;color:rgba(247,244,240,.9);max-width:36ch}
+.hero-accion{padding:18px 20px 6px;background:var(--gris-sombra);max-width:560px;margin:0 auto}
 .disponibilidad{
   display:flex;align-items:center;justify-content:center;gap:7px;
   margin-top:12px;font-weight:500;font-size:12.5px;color:var(--tinta-suave);
 }
 .punto{
-  width:7px;height:7px;border-radius:999px;background:var(--disponible);flex:none;
-  box-shadow:0 0 0 0 rgba(127,176,105,.5);animation:latir 2.8s var(--ease) infinite;
+  width:7px;height:7px;border-radius:999px;background:var(--verde-el);border:1px solid var(--tierra);flex:none;
+  box-shadow:0 0 0 0 rgba(175,254,176,.65);animation:latir 2.8s var(--ease) infinite;
 }
-@keyframes latir{0%,100%{box-shadow:0 0 0 0 rgba(127,176,105,.45)}50%{box-shadow:0 0 0 6px rgba(127,176,105,0)}}
+@keyframes latir{0%,100%{box-shadow:0 0 0 0 rgba(175,254,176,.55)}50%{box-shadow:0 0 0 6px rgba(175,254,176,0)}}
 
 
 /* ============================================================
@@ -203,41 +223,41 @@ svg.ic{
    ============================================================ */
 .sec-head{margin-bottom:20px}
 .sec-head .kicker{display:block;margin-bottom:10px}
-.sec-head h2{margin-bottom:6px;text-wrap:balance}
+.sec-head h2{margin-bottom:6px;text-wrap:balance;color:var(--tierra)}
 .sec-head p{font-size:14px;color:var(--tinta-suave)}
 
 .servicios{display:flex;flex-direction:column;gap:12px}
 .servicio{
-  background:var(--lino);border:1px solid rgba(46,59,51,.08);
+  background:var(--gris-sombra);border:1px solid rgba(58,54,56,.12);
   border-radius:var(--r-card);overflow:hidden;
   transition:border-color .25s var(--ease),box-shadow .25s var(--ease);
 }
-.servicio.abierto{border-color:rgba(201,138,107,.45);box-shadow:0 10px 26px rgba(46,59,51,.07)}
+.servicio.abierto{border-color:var(--tierra);box-shadow:0 10px 26px rgba(58,54,56,.08)}
 .servicio-cab{
   width:100%;display:flex;gap:13px;align-items:center;
   padding:18px;text-align:left;
 }
 .servicio-ic{
-  width:40px;height:40px;flex:none;border-radius:12px;background:var(--arena-clara);
-  display:flex;align-items:center;justify-content:center;color:var(--terracota);
+  width:42px;height:42px;flex:none;border-radius:12px;background:var(--tierra);
+  display:flex;align-items:center;justify-content:center;color:var(--verde-el);
   transition:background .25s,color .25s;
 }
-.servicio.abierto .servicio-ic{background:var(--arena);color:#FDFBF8}
+.servicio.abierto .servicio-ic{background:var(--verde-el);color:var(--tierra)}
 .servicio-ic .ic{width:20px;height:20px;stroke-width:1.5}
 .servicio-txt{min-width:0}
-.servicio-tit{display:block;font-weight:600;font-size:16px;line-height:1.3;margin-bottom:3px;color:var(--tinta)}
+.servicio-tit{display:block;font-family:var(--serif);font-weight:500;font-size:15.5px;line-height:1.3;margin-bottom:3px;color:var(--tinta)}
 .servicio-sub{display:block;font-size:13px;line-height:1.5;color:var(--tinta-suave)}
 .servicio-mas{
-  margin-left:auto;flex:none;width:26px;height:26px;
-  display:flex;align-items:center;justify-content:center;color:var(--arena);
-  transition:transform .3s var(--spring);
+  margin-left:auto;flex:none;width:28px;height:28px;border-radius:999px;background:rgba(58,54,56,.08);
+  display:flex;align-items:center;justify-content:center;color:var(--tierra);
+  transition:transform .3s var(--spring),background .2s;
 }
-.servicio.abierto .servicio-mas{transform:rotate(45deg)}
-.servicio-mas .ic{width:19px;height:19px;stroke-width:1.5}
+.servicio.abierto .servicio-mas{transform:rotate(45deg);background:var(--verde-el)}
+.servicio-mas .ic{width:18px;height:18px;stroke-width:1.75}
 .servicio-cuerpo{height:0;overflow:hidden}
 .servicio-cuerpo-in{
   padding:14px 18px 18px;margin-top:2px;
-  border-top:1px solid rgba(46,59,51,.08);
+  border-top:1px solid rgba(58,54,56,.1);
 }
 .anim-ready .servicio-cuerpo-in .prestaciones li{
   opacity:0;transform:translateY(10px);
@@ -262,9 +282,9 @@ svg.ic{
   color:inherit;
   transition:background .22s var(--ease),transform .18s var(--ease);
 }
-.prest:hover{background:rgba(201,138,107,.09)}
-.prest:active{transform:scale(.985);background:rgba(201,138,107,.14)}
-.prestaciones li + li{border-top:1px solid rgba(46,59,51,.07)}
+.prest:hover{background:rgba(175,254,176,.28)}
+.prest:active{transform:scale(.985);background:rgba(175,254,176,.42)}
+.prestaciones li + li{border-top:1px solid rgba(58,54,56,.08)}
 .prestaciones li + li .prest{margin-top:0}
 
 .prest-txt{min-width:0;flex:1}
@@ -272,20 +292,20 @@ svg.ic{
 .prest-txt > span{display:block;font-size:12.5px;line-height:1.5;color:var(--tinta-suave)}
 .prest-aviso{
   display:block;margin-top:7px;padding-left:10px;
-  border-left:2px solid rgba(201,138,107,.45);
+  border-left:2px solid var(--lila);
   font-size:11.5px;line-height:1.5;color:var(--tinta-suave);
 }
 .prest-meta{flex:none;text-align:right}
-.prest-precio{display:block;font-weight:600;font-size:15px;line-height:1.2;color:var(--terracota);white-space:nowrap}
+.prest-precio{display:block;font-family:var(--serif);font-weight:600;font-size:14px;line-height:1.2;color:var(--tierra);white-space:nowrap}
 .prest-dur{display:block;font-size:11.5px;color:var(--tinta-suave);margin-top:3px;white-space:nowrap}
 .prest-ir{
-  flex:none;width:26px;height:26px;border-radius:999px;
+  flex:none;width:28px;height:28px;border-radius:999px;
   display:flex;align-items:center;justify-content:center;
-  background:var(--arena-clara);color:var(--terracota);
-  transition:background .22s,color .22s,transform .22s var(--ease);
+  background:var(--blanco);border:1px solid rgba(58,54,56,.14);color:var(--tierra);
+  transition:background .22s,color .22s,border-color .22s,transform .22s var(--ease);
 }
 .prest-ir .ic{width:15px;height:15px;stroke-width:2}
-.prest:hover .prest-ir{background:var(--arena);color:#FDFBF8;transform:translateX(2px)}
+.prest:hover .prest-ir{background:var(--tierra);border-color:var(--tierra);color:var(--verde-el);transform:translateX(2px)}
 .aviso-precios{
   margin-top:18px;font-size:12.5px;line-height:1.6;
   color:var(--tinta-suave);text-align:center;
@@ -293,76 +313,79 @@ svg.ic{
 .dato-txt{font-size:19px!important}
 
 /* ============================================================
-   EQUIPO
+   EQUIPO — Fiel al mockup claro del manual (pág. 16)
+   Tarjetas en Tierra húmeda #3A3638 + CTA Verde eléctrico #AFFEB0
+   Bloque La Propuesta con degradado Lila #CEBAFE y borde fino #3A3638
    ============================================================ */
 .equipo{display:flex;flex-direction:column;gap:14px}
 .persona{
-  background:var(--arena-clara);border-radius:22px;overflow:hidden;
-  display:flex;gap:14px;padding:14px;
+  background:var(--tierra);color:var(--gris-sombra);border-radius:22px;overflow:hidden;
+  display:flex;flex-direction:column;gap:16px;padding:18px;
+  box-shadow:0 10px 28px rgba(58,54,56,.12);
 }
 .retrato{
-  width:96px;height:124px;flex:none;
-  border-radius:16px;border-top-right-radius:36px;overflow:hidden;
+  width:100%;height:260px;flex:none;
+  border-radius:14px;overflow:hidden;
   display:flex;align-items:flex-end;padding:9px;
-  font-weight:500;font-size:9.5px;line-height:1.3;color:rgba(46,59,51,.5);
+  font-weight:500;font-size:9.5px;line-height:1.3;color:rgba(58,54,56,.7);
 }
-.retrato-eliana{background:linear-gradient(160deg,#DDCDBE,#C4AE9C)}
-.retrato-delfina-p{background:linear-gradient(160deg,#E4D8CB,#CFC0AE)}
-.retrato-delfina-pr{background:linear-gradient(160deg,#D3DCD4,#B4C2B6)}
+.retrato-eliana{background:linear-gradient(160deg,#E8E2DC,#C8BFC3)}
 .retrato img{width:100%;height:100%;object-fit:cover}
-.persona-info{padding-top:4px;min-width:0}
-.persona-info .nombre{font-family:var(--serif);font-size:21px;line-height:1.1;margin-bottom:3px}
+.persona-info{padding-top:4px;min-width:0;display:flex;flex-direction:column}
+.persona-info .nombre{font-family:var(--serif);font-size:18px;line-height:1.15;color:var(--blanco);margin-bottom:4px}
 .persona-info .rol{
-  font-weight:600;font-size:11px;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--terracota);margin-bottom:9px;
+  font-family:var(--serif);font-weight:500;font-size:10px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--lila);margin-bottom:10px;
 }
-.persona-info .voz{font-size:13px;line-height:1.5;color:var(--tinta-media)}
+.persona-info .voz{font-size:13px;line-height:1.5;color:rgba(247,244,240,.82)}
 .atajo{
-  display:inline-flex;align-items:center;gap:6px;margin-top:10px;
-  font-weight:600;font-size:12px;color:var(--terracota);
-  border-bottom:1px solid rgba(140,90,60,.35);padding-bottom:3px;
-  transition:border-color .2s,gap .2s var(--ease);
+  display:inline-flex;align-items:center;align-self:flex-start;gap:6px;margin-top:auto;padding:8px 14px;
+  border-radius:999px;background:var(--verde-el);color:var(--tierra);white-space:nowrap;
+  font-family:var(--serif);font-weight:600;font-size:10px;letter-spacing:.05em;text-transform:uppercase;
+  transition:background .2s,transform .18s var(--ease),gap .2s var(--ease);
+  margin-top:14px;
 }
-.atajo:hover{border-color:var(--arena);gap:9px}
-.atajo .ic{width:14px;height:14px;stroke-width:1.5}
+.atajo:hover{background:var(--verde-el-h);gap:9px;transform:translateY(-1px)}
+.atajo .ic{width:14px;height:14px;stroke-width:1.75}
 
 .duena{
-  margin-top:18px;background:var(--verde);color:#FDFBF8;
-  border-radius:24px;padding:26px 22px;position:relative;overflow:hidden;
+  margin-top:20px;background:var(--grad-lila);color:var(--tierra);
+  border:1.5px solid var(--tierra);
+  border-radius:24px;padding:28px 22px;position:relative;overflow:hidden;
 }
-.duena .kicker{color:var(--salvia)}
-.duena h3{font-size:24px;color:#FDFBF8;margin:10px 0 12px}
-.duena p{font-size:14px;line-height:1.65;color:rgba(253,251,248,.8)}
+.duena .kicker{color:var(--tinta-suave)}
+.duena h3{font-size:clamp(22px,5.5vw,28px);color:var(--tierra);margin:10px 0 12px;font-weight:500}
+.duena p{font-size:14.5px;line-height:1.65;color:var(--tinta-media)}
 .duena p + p{margin-top:10px}
-.firma{margin-top:18px;display:flex;align-items:center;gap:12px}
+.firma{margin-top:20px;display:flex;align-items:center;gap:14px}
 .firma svg{width:118px;height:42px;overflow:visible}
-.firma span{font-weight:500;font-size:12px;color:var(--salvia)}
+.firma span{font-family:var(--script);font-weight:400;font-size:14px;color:var(--tierra)}
 
 /* ============================================================
-   RESERVA — próximamente: la agenda propia todavía no existe
+   RESERVA — bloque oscuro Tierra húmeda con acentos #AFFEB0 y #CEBAFE
    ============================================================ */
-.reserva{background:var(--verde);color:#FDFBF8;padding:48px 0 52px;position:relative;overflow:hidden}
+.reserva{background:var(--tierra);color:var(--gris-sombra);padding:52px 0 56px;position:relative;overflow:hidden}
 .reserva::before{
-  content:"";position:absolute;top:-160px;right:-140px;width:420px;height:420px;border-radius:999px;
-  background:radial-gradient(circle,rgba(201,138,107,.26) 0%,rgba(201,138,107,.08) 46%,transparent 72%);
+  content:"";position:absolute;top:-160px;right:-140px;width:440px;height:440px;border-radius:999px;
+  background:radial-gradient(circle,rgba(175,254,176,.22) 0%,rgba(206,186,254,.12) 48%,transparent 74%);
   pointer-events:none;animation:flotar 9s ease-in-out infinite;
 }
 @keyframes flotar{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-18px,14px) scale(1.07)}}
 .reserva .wrap{position:relative}
-.reserva h2{color:#FDFBF8;margin-bottom:14px;text-wrap:balance}
-.reserva-copy{font-size:15px;line-height:1.7;color:rgba(253,251,248,.78)}
+.reserva h2{color:var(--blanco);margin-bottom:14px;text-wrap:balance}
+.reserva-copy{font-size:15px;line-height:1.7;color:rgba(247,244,240,.8)}
 .reserva-copy + .reserva-copy{margin-top:12px}
 
 .badge-pronto{
   display:inline-flex;align-items:center;gap:7px;
-  font-weight:600;font-size:11px;letter-spacing:.13em;text-transform:uppercase;
-  color:var(--verde);background:var(--arena);
+  font-family:var(--serif);font-weight:600;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--tierra);background:var(--verde-el);
   border-radius:999px;padding:9px 15px;margin-bottom:18px;
   position:relative;overflow:hidden;
 }
 .badge-pronto::after{
   content:"";position:absolute;inset:0;
-  background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.5) 50%,transparent 80%);
+  background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.55) 50%,transparent 80%);
   background-size:200% 100%;animation:shimmer 4s ease-in-out infinite;
 }
 @keyframes shimmer{0%{background-position:200% 0}60%,100%{background-position:-200% 0}}
@@ -370,32 +393,32 @@ svg.ic{
 
 .reserva-panel{
   margin-top:28px;padding:24px 20px;border-radius:24px;
-  background:rgba(253,251,248,.05);border:1px solid rgba(253,251,248,.14);
+  background:rgba(247,244,240,.06);border:1px solid rgba(247,244,240,.14);
 }
 .panel-rotulo{
-  display:block;font-weight:600;font-size:10.5px;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--salvia);margin-bottom:18px;
+  display:block;font-family:var(--serif);font-weight:600;font-size:10.5px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--lila);margin-bottom:18px;
 }
 .pronto-lista{list-style:none;display:flex;flex-direction:column;gap:18px}
 .pronto-lista li{display:flex;gap:14px;align-items:flex-start}
 .pronto-ic{
   width:38px;height:38px;flex:none;border-radius:12px;
-  background:rgba(201,138,107,.16);color:var(--arena);
+  background:rgba(175,254,176,.14);color:var(--verde-el);
   display:flex;align-items:center;justify-content:center;
 }
 .pronto-ic .ic{width:19px;height:19px}
-.pronto-lista div{font-size:13.5px;line-height:1.5;color:rgba(253,251,248,.7)}
+.pronto-lista div{font-size:13.5px;line-height:1.5;color:rgba(247,244,240,.75)}
 .pronto-lista b{
   display:block;font-weight:600;font-size:15px;line-height:1.3;
-  color:#FDFBF8;margin-bottom:3px;
+  color:var(--blanco);margin-bottom:3px;
 }
 
 .progreso-obra{display:flex;align-items:center;gap:12px;margin-top:24px}
 .progreso-barra{
-  flex:1;height:4px;border-radius:99px;background:rgba(253,251,248,.14);overflow:hidden;
+  flex:1;height:4px;border-radius:99px;background:rgba(247,244,240,.16);overflow:hidden;
 }
 .progreso-barra i{
-  display:block;height:100%;width:38%;border-radius:99px;background:var(--arena);
+  display:block;height:100%;width:38%;border-radius:99px;background:var(--verde-el);
   animation:avanzar 3.6s var(--ease) infinite;
 }
 @keyframes avanzar{
@@ -404,66 +427,68 @@ svg.ic{
   100%{transform:translateX(260%);width:38%}
 }
 .progreso-obra span{
-  font-weight:600;font-size:10.5px;letter-spacing:.12em;
-  text-transform:uppercase;color:var(--salvia);flex:none;
+  font-family:var(--serif);font-weight:600;font-size:10px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--lila);flex:none;
 }
 
 .reserva-acciones{display:flex;flex-direction:column;gap:11px;margin-top:26px}
 .btn-borde{
-  background:transparent;color:#FDFBF8;
-  border:1.5px solid rgba(253,251,248,.32);
+  background:transparent;color:var(--blanco);
+  border:1.5px solid rgba(247,244,240,.35);
 }
-.btn-borde:hover{background:rgba(253,251,248,.08);border-color:rgba(253,251,248,.5)}
-.btn-borde .ic{width:20px;height:20px}
+.btn-borde:hover{background:rgba(247,244,240,.1);border-color:var(--verde-el);color:var(--verde-el)}
+.btn-borde .ic{width:19px;height:19px}
 
 
 /* ============================================================
    CONFIANZA / UBICACIÓN
    ============================================================ */
 .datos{display:flex;gap:9px;margin-bottom:24px}
-.dato{flex:1;background:var(--arena-clara);border-radius:16px;padding:14px 10px;text-align:center}
-.dato b{display:block;font-family:var(--serif);font-weight:400;font-size:20px;line-height:1;margin-bottom:5px}
+.dato{flex:1;background:var(--blanco);border:1px solid rgba(58,54,56,.12);border-radius:16px;padding:14px 10px;text-align:center}
+.dato b{display:block;font-family:var(--serif);font-weight:500;font-size:20px;line-height:1;margin-bottom:5px;color:var(--tierra)}
 .dato span{font-weight:500;font-size:11px;line-height:1.3;color:var(--tinta-suave)}
 
 .mapa{
   position:relative;height:170px;border-radius:var(--r-media);overflow:hidden;
-  background:linear-gradient(150deg,#DCE3DC,#C3D0C5);margin-bottom:14px;
+  background:linear-gradient(150deg,#ECE8E3,#DAD3D6);border:1px solid rgba(58,54,56,.12);margin-bottom:14px;
 }
 .mapa-fondo{position:absolute;inset:0;width:100%;height:100%}
 .mapa-pin{
   position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);
-  width:34px;height:34px;border-radius:999px;background:var(--terracota);
-  display:flex;align-items:center;justify-content:center;color:#FDFBF8;
-  box-shadow:0 6px 16px rgba(46,59,51,.28);
+  width:38px;height:38px;border-radius:999px;background:var(--verde-el);border:2px solid var(--tierra);
+  display:flex;align-items:center;justify-content:center;color:var(--tierra);
+  box-shadow:0 6px 16px rgba(58,54,56,.25);
 }
-.mapa-pin .ic{width:17px;height:17px;stroke-width:1.75}
+.mapa-pin .ic{width:17px;height:17px;stroke-width:2}
 .mapa-btn{
   position:absolute;left:12px;bottom:12px;
-  background:var(--lino);border-radius:999px;padding:10px 14px;
-  font-weight:600;font-size:12px;color:var(--terracota);
+  background:var(--tierra);border-radius:999px;padding:10px 15px;
+  font-family:var(--serif);font-weight:500;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--blanco);
   display:inline-flex;align-items:center;gap:6px;
-  box-shadow:0 4px 14px rgba(46,59,51,.14);
+  box-shadow:0 4px 14px rgba(58,54,56,.2);transition:background .2s,color .2s;
 }
+.mapa-btn:hover{background:var(--verde-el);color:var(--tierra)}
 .mapa-btn .ic{width:14px;height:14px;stroke-width:1.75}
 
 .contacto{display:flex;flex-direction:column;gap:12px;font-size:14px;line-height:1.5;color:var(--tinta-media)}
 .contacto li{display:flex;gap:11px;list-style:none}
-.contacto .ic{width:19px;height:19px;flex:none;stroke-width:1.5;color:var(--arena);margin-top:1px}
+.contacto .ic{width:19px;height:19px;flex:none;stroke-width:1.5;color:var(--tierra);margin-top:1px}
 .contacto small{display:block;font-size:13px;color:var(--tinta-suave)}
+.contacto a{color:var(--tierra);font-weight:600;text-decoration:underline;text-decoration-color:var(--lila);text-underline-offset:3px}
 
-.sub-tit{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.14;letter-spacing:-.01em;margin-bottom:20px}
+.sub-tit{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.18;letter-spacing:-.02em;margin-bottom:20px;color:var(--tierra)}
 
 /* Tarjeta de contacto directo */
 .tarjeta-contacto{
-  background:var(--arena-clara);border-radius:22px;padding:22px 20px;margin-top:26px;
+  background:var(--grad-verde);border:1.5px solid var(--tierra);border-radius:22px;padding:22px 20px;margin-top:26px;
 }
-.contacto-copy{font-size:14.5px;line-height:1.6;color:var(--tinta-media);margin-bottom:18px}
-.btn-wa{background:var(--wa);color:#fff;box-shadow:0 6px 18px rgba(37,211,102,.3)}
-.btn-wa:hover{box-shadow:0 10px 26px rgba(37,211,102,.38)}
-.btn-wa .ic{width:20px;height:20px}
+.contacto-copy{font-size:14.5px;line-height:1.6;color:var(--tierra);margin-bottom:18px}
+.btn-wa{background:var(--tierra);color:var(--verde-el);box-shadow:0 6px 18px rgba(58,54,56,.2)}
+.btn-wa:hover{background:var(--tierra-2);box-shadow:0 10px 26px rgba(58,54,56,.28)}
+.btn-wa .ic{width:19px;height:19px}
 .contacto-mini{list-style:none;margin-top:18px;display:flex;flex-direction:column;gap:12px}
-.contacto-mini li{display:flex;gap:11px;align-items:center;font-size:13.5px;color:var(--tinta-suave)}
-.contacto-mini .ic{width:17px;height:17px;color:var(--arena)}
+.contacto-mini li{display:flex;gap:11px;align-items:center;font-size:13.5px;color:var(--tinta-media)}
+.contacto-mini .ic{width:17px;height:17px;color:var(--tierra)}
 
 /* ============================================================
    RESEÑAS — carrusel continuo, todas las tarjetas del mismo tamaño
@@ -480,12 +505,12 @@ svg.ic{
 
 .resena{
   width:300px;flex:none;display:flex;flex-direction:column;
-  background:var(--lino);border:1px solid rgba(46,59,51,.08);
+  background:var(--gris-sombra);border:1px solid rgba(58,54,56,.12);
   border-radius:22px;padding:24px 22px;
   transition:border-color .25s var(--ease),transform .25s var(--ease);
 }
-.resena:hover{border-color:rgba(201,138,107,.45);transform:translateY(-3px)}
-.estrellas{display:inline-flex;gap:3px;color:var(--arena);margin-bottom:14px}
+.resena:hover{border-color:var(--tierra);transform:translateY(-3px)}
+.estrellas{display:inline-flex;gap:3px;color:var(--tierra);margin-bottom:14px}
 .estrellas .ic{width:15px;height:15px}
 .resena-texto{
   font-size:14.5px;line-height:1.62;color:var(--tinta-media);
@@ -494,13 +519,13 @@ svg.ic{
 }
 .resena-pie{
   display:flex;align-items:center;gap:12px;margin-top:auto;
-  padding-top:16px;border-top:1px solid rgba(46,59,51,.08);
+  padding-top:16px;border-top:1px solid rgba(58,54,56,.1);
 }
 .avatar{
   width:38px;height:38px;flex:none;border-radius:999px;
-  background:var(--arena-clara);color:var(--terracota);
+  background:var(--lila);color:var(--tierra);border:1px solid rgba(58,54,56,.16);
   display:flex;align-items:center;justify-content:center;
-  font-family:var(--serif);font-size:16px;line-height:1;
+  font-family:var(--serif);font-weight:600;font-size:14px;line-height:1;
 }
 .resena-quien{display:flex;flex-direction:column;min-width:0;line-height:1.35}
 .resena-quien b{font-weight:600;font-size:14px;color:var(--tinta)}
@@ -514,31 +539,29 @@ svg.ic{
    FOOTER
    ============================================================ */
 .pie{
-  background:var(--lino);border-top:1px solid rgba(46,59,51,.08);
-  padding:26px 0 calc(52px + var(--safe-b));
+  background:var(--blanco);border-top:1px solid rgba(58,54,56,.12);
+  padding:32px 0 calc(56px + var(--safe-b));
 }
 .pie .marca-pie{
-  display:flex;align-items:center;gap:10px;
-  font-family:var(--serif);font-size:22px;line-height:1;margin-bottom:12px;
+  display:flex;align-items:center;gap:10px;margin-bottom:14px;
 }
-.semilla-pie{width:24px;height:24px;flex:none}
+.pie .marca-pie img{height:38px;width:auto;object-fit:contain}
 .pie-tagline{font-size:14px;line-height:1.6;color:var(--tinta-suave);max-width:36ch}
 .pie-redes{display:flex;gap:10px;margin-top:20px}
 .red{
   width:46px;height:46px;border-radius:999px;
   display:flex;align-items:center;justify-content:center;
-  background:var(--arena-clara);color:var(--verde);
-  transition:transform .2s var(--ease),background .22s,color .22s;
+  background:var(--gris-sombra);border:1px solid rgba(58,54,56,.14);color:var(--tierra);
+  transition:transform .2s var(--ease),background .22s,color .22s,border-color .22s;
 }
 .red .ic{width:21px;height:21px}
 .red:active{transform:scale(.94)}
-.red:hover{transform:translateY(-2px)}
-.red-wa:hover{background:var(--wa);color:#fff}
-.red-ig:hover{background:var(--terracota);color:#FDFBF8}
-.red:not(.red-wa):not(.red-ig):hover{background:var(--verde);color:var(--lino)}
+.red:hover{transform:translateY(-2px);background:var(--verde-el);border-color:var(--tierra);color:var(--tierra)}
+.red-wa:hover{background:var(--wa);border-color:var(--wa);color:#fff}
+.red-ig:hover{background:var(--lila);border-color:var(--tierra);color:var(--tierra)}
 .pie-legal{
-  margin-top:28px;padding-top:20px;border-top:1px solid rgba(46,59,51,.09);
-  font-size:11.5px;line-height:1.5;color:var(--tinta-suave);opacity:.85;
+  margin-top:28px;padding-top:20px;border-top:1px solid rgba(58,54,56,.1);
+  font-size:11.5px;line-height:1.5;color:var(--tinta-suave);
 }
 
 /* ============================================================
@@ -554,17 +577,17 @@ svg.ic{
 }
 .barra.visible{opacity:1;transform:none;pointer-events:auto}
 .barra .btn{
-  flex:1;min-height:56px;
-  box-shadow:0 10px 30px rgba(35,41,37,.3),0 2px 8px rgba(35,41,37,.16);
+  flex:1;min-height:54px;
+  box-shadow:0 10px 30px rgba(58,54,56,.28),0 2px 8px rgba(58,54,56,.16);
 }
 .wa{
-  width:56px;height:56px;flex:none;border-radius:999px;background:var(--wa);
+  width:54px;height:54px;flex:none;border-radius:999px;background:var(--wa);
   display:flex;align-items:center;justify-content:center;color:#fff;
   animation:respirar 3.4s ease-in-out infinite;
   transition:transform .2s var(--ease);
 }
 .wa:active{transform:scale(.94)}
-.wa svg{width:27px;height:27px}
+.wa svg{width:26px;height:26px}
 @keyframes respirar{
   0%,100%{box-shadow:0 8px 22px rgba(37,211,102,.38),0 0 0 0 rgba(37,211,102,.35)}
   50%{box-shadow:0 8px 22px rgba(37,211,102,.38),0 0 0 14px rgba(37,211,102,0)}
@@ -574,27 +597,27 @@ svg.ic{
    BOTTOM SHEET (menú)
    ============================================================ */
 .velo{
-  position:fixed;inset:0;z-index:80;background:rgba(35,41,37,.42);
+  position:fixed;inset:0;z-index:80;background:rgba(58,54,56,.5);
   opacity:0;pointer-events:none;transition:opacity .28s var(--ease);
-  -webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
+  -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);
 }
 .velo.on{opacity:1;pointer-events:auto}
 .hoja{
   position:fixed;left:0;right:0;bottom:0;z-index:90;
-  background:var(--lino);border-radius:26px 26px 0 0;
+  background:var(--gris-sombra);border-radius:26px 26px 0 0;
   padding:12px 20px calc(24px + var(--safe-b));
   transform:translateY(101%);transition:transform .34s var(--ease);
-  box-shadow:0 -14px 40px rgba(35,41,37,.16);
+  box-shadow:0 -14px 40px rgba(58,54,56,.2);
 }
 .hoja.on{transform:none}
-.hoja-agarre{width:38px;height:4px;border-radius:99px;background:rgba(46,59,51,.18);margin:0 auto 16px}
+.hoja-agarre{width:38px;height:4px;border-radius:99px;background:rgba(58,54,56,.2);margin:0 auto 16px}
 .hoja a{
   display:flex;align-items:center;gap:13px;padding:15px 4px;
   font-weight:500;font-size:16px;color:var(--tinta);
-  border-bottom:1px solid rgba(46,59,51,.07);
+  border-bottom:1px solid rgba(58,54,56,.08);
 }
 .hoja a:last-of-type{border-bottom:0}
-.hoja a .ic{width:20px;height:20px;stroke-width:1.5;color:var(--arena)}
+.hoja a .ic{width:20px;height:20px;stroke-width:1.5;color:var(--tierra)}
 .hoja a .flecha{margin-left:auto;color:var(--tinta-suave);width:16px;height:16px}
 
 /* ============================================================
@@ -610,8 +633,8 @@ svg.ic{
   .wrap{max-width:720px}
   .servicios{display:grid;grid-template-columns:1fr 1fr;align-items:start}
   .servicios .servicio:first-child{grid-column:1 / -1}
-  .equipo{flex-direction:row}
-  .persona{flex:1}
+  .persona{flex-direction:row;align-items:center;gap:24px;padding:22px}
+  .retrato{width:200px;height:250px}
   .datos{gap:14px}
 }
 
@@ -622,79 +645,78 @@ svg.ic{
   :root{--header-h:76px}
   .wrap{max-width:1200px;padding:0 48px}
   section{padding:104px 0}
-  h1{font-size:clamp(46px,3.8vw,62px)}
-  h2{font-size:clamp(34px,2.9vw,44px)}
-  body{font-size:17px}
+  h1{font-size:clamp(42px,3.6vw,56px)}
+  h2{font-size:clamp(30px,2.5vw,38px)}
+  body{font-size:16.5px}
   .solo-desktop{display:block}
   .barra{display:none}
 
-  /* --- Header con navegación real --- */
+  /* --- Header con navegación real (Tierra húmeda #3A3638 + CTA Verde eléctrico) --- */
   .header{height:var(--header-h)}
-  .header.compacto{height:62px;background:rgba(250,246,241,.94)}
-  .wordmark{font-size:24px}
-  .header.compacto .wordmark{font-size:21px}
-  .marca .semilla{width:26px;height:26px}
+  .header.compacto{height:64px;background:rgba(58,54,56,.98)}
+  .marca .logo-img{height:34px}
+  .header.compacto .marca .logo-img{height:28px}
   .btn-menu,.link-turnos{display:none}
   #cta-header{display:inline-flex}
-  .header-acciones{gap:26px}
-  .header-acciones .btn{min-height:46px;padding:13px 24px;font-size:14.5px}
-  .nav-desktop{display:flex;align-items:center;gap:30px;margin-left:auto;margin-right:8px}
+  .header-acciones{gap:24px}
+  .header-acciones .btn{min-height:42px;padding:11px 22px;font-size:11.5px}
+  .nav-desktop{display:flex;align-items:center;gap:28px;margin-left:auto;margin-right:12px}
   .nav-desktop a{
-    position:relative;font-weight:500;font-size:14.5px;color:var(--tinta-media);
-    padding:6px 0;transition:color .2s;
+    position:relative;font-family:var(--serif);font-weight:400;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;
+    color:rgba(247,244,240,.85);padding:6px 0;transition:color .2s;
   }
   .nav-desktop a::after{
-    content:"";position:absolute;left:0;right:100%;bottom:0;height:1.5px;
-    background:var(--arena);transition:right .28s var(--ease);
+    content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;
+    background:var(--verde-el);transition:right .28s var(--ease);
   }
-  .nav-desktop a:hover{color:var(--tinta)}
+  .nav-desktop a:hover{color:var(--blanco)}
   .nav-desktop a:hover::after{right:0}
 
   /* --- Hero: todo dentro de la imagen, alineado a una sola columna --- */
-  .hero{position:relative;margin-top:0}
-  .hero-media{height:100vh;max-height:none;min-height:640px}
+  .hero{position:relative;margin-top:var(--header-h)}
+  .hero-media{height:calc(100vh - var(--header-h));max-height:820px;min-height:580px}
   .hero-media img{transform-origin:60% 50%}
   .hero-velo{
     background:
-      linear-gradient(to top,rgba(35,41,37,.84) 0%,rgba(35,41,37,.58) 34%,rgba(35,41,37,.2) 62%,rgba(35,41,37,.3) 100%),
-      linear-gradient(to right,rgba(35,41,37,.7) 0%,rgba(35,41,37,.38) 38%,rgba(35,41,37,.06) 66%,transparent 80%);
+      linear-gradient(to top,rgba(58,54,56,.86) 0%,rgba(58,54,56,.52) 34%,rgba(58,54,56,.18) 64%,rgba(58,54,56,.2) 100%),
+      linear-gradient(to right,rgba(58,54,56,.72) 0%,rgba(58,54,56,.36) 42%,rgba(58,54,56,.06) 72%,transparent 85%);
   }
   .hero-texto{
-    left:50%;right:auto;top:auto;bottom:188px;
+    left:50%;right:auto;top:auto;bottom:176px;
     transform:translateX(-50%);
     width:100%;max-width:1200px;padding:0 48px;
   }
-  .hero-texto .kicker{font-size:12px;letter-spacing:.2em;margin-bottom:18px}
-  .hero-texto h1{max-width:15ch;margin-bottom:18px}
-  .hero-texto p{font-size:18px;line-height:1.6;max-width:44ch;text-shadow:0 1px 14px rgba(35,41,37,.45)}
+  .hero-texto .kicker{font-size:11.5px;letter-spacing:.2em;margin-bottom:16px}
+  .hero-texto h1{max-width:16ch;margin-bottom:18px}
+  .hero-texto p{font-size:17.5px;line-height:1.6;max-width:44ch;text-shadow:0 1px 14px rgba(58,54,56,.45)}
   .hero-accion{
-    position:absolute;left:50%;transform:translateX(-50%);bottom:88px;
+    position:absolute;left:50%;transform:translateX(-50%);bottom:84px;
     width:100%;max-width:1200px;padding:0 48px;background:none;margin:0;
     display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;gap:14px 26px;
   }
-  .hero-accion .btn-full{width:auto;min-width:262px}
-  .disponibilidad{margin:0;padding:0}
-  .disponibilidad{color:rgba(253,251,248,.86)}
+  .hero-accion .btn-full{width:auto;min-width:250px}
+  .disponibilidad{margin:0;padding:0;color:rgba(247,244,240,.88)}
 
   /* --- Encabezados de sección: título a la izquierda, apoyo a la derecha --- */
   .sec-head{
-    display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end;
+    display:grid;grid-template-columns:1.1fr .9fr;gap:12px 48px;align-items:end;
     max-width:none;margin-bottom:44px;
-    padding-bottom:26px;border-bottom:1px solid rgba(46,59,51,.1);
+    padding-bottom:26px;border-bottom:1px solid rgba(58,54,56,.14);
   }
-  .sec-head .kicker{grid-column:1;margin-bottom:14px}
+  .sec-head > div{grid-column:1}
+  .sec-head .kicker{grid-column:1;margin-bottom:10px}
   .sec-head h2{grid-column:1;margin:0}
-  .sec-head p{grid-column:2;grid-row:2;font-size:16px;max-width:44ch;padding-bottom:6px}
+  .sec-head > p{grid-column:2;grid-row:1 / span 3;align-self:end;font-size:15.5px;max-width:44ch;padding-bottom:6px}
 
   /* --- Servicios: sin acordeón, todo a la vista, tarjetas parejas --- */
   .servicios{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:start}
   .servicio{display:flex;flex-direction:column;transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .25s}
-  .servicio:hover{transform:translateY(-4px);box-shadow:0 16px 38px rgba(46,59,51,.09);border-color:rgba(201,138,107,.4)}
+  .servicio:hover{transform:translateY(-4px);box-shadow:0 16px 38px rgba(58,54,56,.09);border-color:var(--tierra)}
   .servicio-cab{flex-direction:column;align-items:flex-start;gap:0;padding:28px 22px 0;cursor:default}
   .servicio-ic{width:50px;height:50px;border-radius:15px;margin-bottom:20px}
   .servicio-ic .ic{width:24px;height:24px}
-  .servicio-tit{font-size:20px;margin-bottom:8px}
-  .servicio-sub{font-size:15px}
+  .servicio-tit{font-size:18px;margin-bottom:8px}
+  .servicio-sub{font-size:14.5px}
   .servicio-mas{display:none}
   .servicio-cuerpo{height:auto!important;overflow:visible}
   .servicio-cuerpo-in{padding:18px 22px 24px;margin-top:18px}
@@ -702,25 +724,25 @@ svg.ic{
   .anim-ready .servicio-cuerpo-in .prestaciones li{opacity:1;transform:none}
   .prest-txt b{font-size:15px}
   .prest-txt > span{font-size:13px}
-  .prest-precio{font-size:16px}
+  .prest-precio{font-size:15px}
   .aviso-precios{margin-top:28px;font-size:13.5px}
 
 
-  /* --- Equipo: retratos grandes --- */
-  .equipo{flex-direction:row;gap:24px}
-  .persona{flex:1;padding:20px;border-radius:26px;gap:20px}
-  .retrato{width:170px;height:224px;border-radius:20px;border-top-right-radius:48px;font-size:11px}
-  .persona-info{padding-top:10px}
-  .persona-info .nombre{font-size:28px;margin-bottom:5px}
-  .persona-info .rol{font-size:11.5px;margin-bottom:14px}
-  .persona-info .voz{font-size:16px;line-height:1.55}
-  .atajo{margin-top:18px;font-size:13.5px}
+  /* --- Profesional destacada: tarjeta horizontal en Tierra húmeda --- */
+  .equipo{display:block}
+  .persona{flex-direction:row;align-items:center;padding:30px 36px;border-radius:28px;gap:36px}
+  .retrato{width:260px;height:310px;min-height:310px!important;border-radius:20px;font-size:12px}
+  .persona-info{padding-top:0;flex:1}
+  .persona-info .nombre{font-size:28px;margin-bottom:8px;overflow-wrap:anywhere}
+  .persona-info .rol{font-size:11.5px;margin-bottom:16px}
+  .persona-info .voz{font-size:16px;line-height:1.65;margin-bottom:22px;max-width:52ch}
+  .atajo{margin-top:0;font-size:11.5px;padding:12px 22px}
   .duena{
     margin-top:24px;display:grid;grid-template-columns:.85fr 1.15fr;
-    gap:56px;align-items:center;padding:56px 52px;border-radius:30px;
+    gap:56px;align-items:center;padding:52px 52px;border-radius:28px;
   }
-  .duena h3{font-size:32px;margin:14px 0 0}
-  .duena p{font-size:16px}
+  .duena h3{font-size:30px;margin:14px 0 0}
+  .duena p{font-size:15.5px}
 
   /* --- Reserva próximamente: argumento a la izquierda, lo que viene a la derecha --- */
   .reserva{padding:104px 0}
@@ -732,7 +754,7 @@ svg.ic{
   .reserva-acciones{grid-column:1;grid-row:2;flex-direction:row;flex-wrap:wrap;margin-top:36px}
   .reserva-acciones .btn{flex:0 1 auto}
   .reserva h2{margin-bottom:20px}
-  .reserva-copy{font-size:17px}
+  .reserva-copy{font-size:16.5px}
   .pronto-lista{gap:22px}
   .pronto-lista div{font-size:14.5px}
   .pronto-lista b{font-size:16px}
@@ -741,50 +763,49 @@ svg.ic{
   /* --- Confianza: dos columnas alineadas, sin huecos --- */
   .datos{gap:24px;margin-bottom:56px}
   .dato{padding:30px 18px;border-radius:20px}
-  .dato b{font-size:38px;margin-bottom:9px}
+  .dato b{font-size:34px;margin-bottom:9px}
   .dato span{font-size:13px}
   .confianza-grid{
     display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start;
   }
   .sub-tit{
-    font-family:var(--serif);font-size:26px;line-height:1.2;margin-bottom:22px;
-    padding-bottom:16px;border-bottom:1px solid rgba(46,59,51,.1);
+    font-family:var(--serif);font-size:24px;line-height:1.2;margin-bottom:22px;
+    padding-bottom:16px;border-bottom:1px solid rgba(58,54,56,.14);
   }
   .mapa{height:320px;margin-bottom:26px}
-  .mapa-btn{left:16px;bottom:16px;font-size:13px;padding:12px 16px}
-  .contacto{font-size:16px;gap:16px}
+  .mapa-btn{left:16px;bottom:16px;font-size:11.5px;padding:12px 18px}
+  .contacto{font-size:15.5px;gap:16px}
   .tarjeta-contacto{margin-top:0;padding:30px;border-radius:26px}
-  .contacto-copy{font-size:16px}
-  .contacto-mini{margin-top:22px;padding-top:22px;border-top:1px solid rgba(46,59,51,.09)}
+  .contacto-copy{font-size:15.5px}
+  .contacto-mini{margin-top:22px;padding-top:22px;border-top:1px solid rgba(58,54,56,.14)}
   .contacto-mini li{font-size:14.5px}
 
   /* --- Carrusel de reseñas --- */
   .carrusel{padding:6px 0 10px}
   .carrusel-set{gap:24px;padding-right:24px}
   .resena{width:400px;padding:32px 30px;border-radius:26px}
-  .resena-texto{font-size:16px;line-height:1.7;-webkit-line-clamp:7}
+  .resena-texto{font-size:15.5px;line-height:1.7;-webkit-line-clamp:7}
   .estrellas .ic{width:17px;height:17px}
-  .avatar{width:44px;height:44px;font-size:18px}
+  .avatar{width:44px;height:44px;font-size:16px}
   .resena-quien b{font-size:15px}
   .carrusel-nota{margin-top:30px;font-size:13.5px}
 
   /* --- Footer de escritorio --- */
-  .pie{padding:56px 0 44px}
+  .pie{padding:60px 0 44px}
   .pie .wrap{display:grid;grid-template-columns:1.5fr 1fr 1.2fr;gap:56px;align-items:start}
-  .pie .marca-pie{font-size:27px;margin-bottom:14px}
-  .semilla-pie{width:28px;height:28px}
+  .pie .marca-pie img{height:44px}
   .pie-tagline{font-size:15px;max-width:34ch}
   .pie-col h4{
-    font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--terracota);margin-bottom:16px;
+    font-family:var(--serif);font-weight:600;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--vison);margin-bottom:16px;
   }
   .pie-col ul{list-style:none;display:flex;flex-direction:column;gap:11px}
   .pie-col a{font-size:14.5px;color:var(--tinta-media);display:inline-flex;align-items:center;gap:8px}
-  .pie-col a:hover{color:var(--terracota)}
-  .pie-col .ic{width:16px;height:16px;color:var(--arena)}
+  .pie-col a:hover{color:var(--tierra)}
+  .pie-col .ic{width:16px;height:16px;color:var(--tierra)}
   .pie-legal{
     grid-column:1 / -1;margin-top:36px;padding-top:24px;
-    border-top:1px solid rgba(46,59,51,.09);font-size:12.5px;
+    border-top:1px solid rgba(58,54,56,.12);font-size:12.5px;
   }
 
   .wa-desktop{
@@ -800,57 +821,59 @@ svg.ic{
   section{padding:120px 0}
 }
 
-/* --- Sección Productos & Catálogo --- */
+/* --- Sección Productos & Catálogo (Submarca Tienda Seed) --- */
+.tienda-brand-lockup{height:34px;width:auto;object-fit:contain;margin-bottom:12px}
 .prod-filtros{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:24px;scrollbar-width:none;-ms-overflow-style:none}
 .prod-filtros::-webkit-scrollbar{display:none}
-.prod-chip{flex:none;padding:8px 16px;border-radius:999px;background:var(--lino);border:1px solid rgba(46,59,51,.12);font-size:13px;font-weight:500;color:var(--tinta-media);cursor:pointer;transition:all .2s var(--ease)}
-.prod-chip.on,.prod-chip:hover{background:var(--verde);color:var(--lino);border-color:var(--verde)}
+.prod-chip{flex:none;padding:8px 16px;border-radius:999px;background:var(--gris-sombra);border:1px solid rgba(58,54,56,.14);font-size:13px;font-weight:500;color:var(--tinta-media);cursor:pointer;transition:all .2s var(--ease)}
+.prod-chip.on,.prod-chip:hover{background:var(--tierra);color:var(--verde-el);border-color:var(--tierra)}
 
 .prod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
-.prod-card{background:#FDFBF8;border:1px solid rgba(46,59,51,.1);border-radius:var(--r-card);padding:18px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
-.prod-card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(46,59,51,.08)}
-.prod-badge{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--terracota);margin-bottom:6px}
-.prod-tit{font-family:var(--serif);font-size:19px;color:var(--tinta);line-height:1.25;margin-bottom:6px}
+.prod-card{background:var(--blanco);border:1px solid rgba(58,54,56,.12);border-radius:var(--r-card);padding:18px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .2s var(--ease),box-shadow .2s var(--ease),border-color .2s}
+.prod-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(58,54,56,.09);border-color:var(--tierra)}
+.prod-badge{display:inline-block;font-family:var(--serif);font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--tierra);background:rgba(206,186,254,.45);padding:3px 9px;border-radius:999px;margin-bottom:8px}
+.prod-tit{font-family:var(--serif);font-size:16px;font-weight:500;color:var(--tinta);line-height:1.3;margin-bottom:6px}
 .prod-desc{font-size:13px;color:var(--tinta-suave);margin-bottom:16px;line-height:1.45}
-.prod-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:12px;border-top:1px solid rgba(46,59,51,.06)}
-.prod-precio{font-weight:700;font-size:17px;color:var(--verde)}
-.btn-add-cart{padding:8px 14px;border-radius:999px;background:var(--arena-clara);color:var(--terracota);font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:5px;transition:all .2s var(--ease)}
-.btn-add-cart:hover,.btn-add-cart:active{background:var(--arena);color:#fff}
-.badge-sin-stock{background:#fee2e2;color:#991b1b;border-radius:6px;padding:2px 8px;font-size:11px;font-weight:700;margin-left:6px;display:inline-block}
-.btn-add-cart.disabled,.btn-add-cart:disabled{background:#EFE5DA!important;color:#a3a3a3!important;cursor:not-allowed!important;opacity:0.7!important;border-color:transparent!important}
+.prod-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:12px;border-top:1px solid rgba(58,54,56,.1)}
+.prod-precio{font-family:var(--serif);font-weight:600;font-size:16px;color:var(--tierra)}
+.btn-add-cart{padding:8px 14px;border-radius:999px;background:var(--verde-el);color:var(--tierra);font-family:var(--serif);font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;display:inline-flex;align-items:center;gap:5px;transition:all .2s var(--ease)}
+.btn-add-cart:hover,.btn-add-cart:active{background:var(--tierra);color:var(--verde-el)}
+.badge-sin-stock{background:var(--coral);color:var(--tierra);border-radius:999px;padding:3px 9px;font-size:10px;font-weight:700;margin-left:6px;display:inline-block}
+.btn-add-cart.disabled,.btn-add-cart:disabled{background:#E6E1DC!important;color:#8D8689!important;cursor:not-allowed!important;opacity:0.8!important;border-color:transparent!important}
 
 /* --- Barra Flotante del Carrito --- */
-.cart-bar{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(120px);z-index:85;width:calc(100% - 40px);max-width:480px;background:var(--verde);color:var(--lino);border-radius:999px;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 12px 35px rgba(46,59,51,.35);opacity:0;pointer-events:none;transition:transform .35s var(--spring),opacity .3s var(--ease)}
+.cart-bar{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(120px);z-index:85;width:calc(100% - 40px);max-width:480px;background:var(--tierra);color:var(--blanco);border-radius:999px;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 12px 35px rgba(58,54,56,.38);opacity:0;pointer-events:none;transition:transform .35s var(--spring),opacity .3s var(--ease)}
 .cart-bar.on{transform:translateX(-50%) translateY(0);opacity:1;pointer-events:auto}
 .cart-bar-info{display:flex;align-items:center;gap:12px}
-.cart-count-badge{background:var(--arena);color:var(--verde);font-weight:700;font-size:13px;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center}
-.cart-bar-monto{font-weight:600;font-size:15px}
-.btn-ver-cart{background:var(--arena);color:var(--verde);font-weight:600;font-size:13.5px;padding:8px 16px;border-radius:999px;display:inline-flex;align-items:center;gap:6px;transition:transform .18s var(--ease)}
+.cart-count-badge{background:var(--verde-el);color:var(--tierra);font-family:var(--serif);font-weight:700;font-size:13px;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.cart-bar-monto{font-family:var(--serif);font-weight:600;font-size:15px}
+.btn-ver-cart{background:var(--verde-el);color:var(--tierra);font-family:var(--serif);font-weight:600;font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;padding:9px 16px;border-radius:999px;display:inline-flex;align-items:center;gap:6px;transition:transform .18s var(--ease)}
 .btn-ver-cart:active{transform:scale(.95)}
 
 /* --- Modal Carrito Slide-Up --- */
-.cart-modal-backdrop{position:fixed;inset:0;z-index:95;background:rgba(35,41,37,.6);opacity:0;pointer-events:none;transition:opacity .3s var(--ease);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.cart-modal-backdrop{position:fixed;inset:0;z-index:95;background:rgba(58,54,56,.6);opacity:0;pointer-events:none;transition:opacity .3s var(--ease);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
 .cart-modal-backdrop.on{opacity:1;pointer-events:auto}
-.cart-modal{position:fixed;bottom:0;left:50%;transform:translateX(-50%) translateY(100%);z-index:100;width:100%;max-width:540px;background:var(--lino);border-top-left-radius:28px;border-top-right-radius:28px;padding:24px 20px 32px;max-height:85vh;display:flex;flex-direction:column;transition:transform .38s var(--spring);box-shadow:0 -10px 40px rgba(0,0,0,.25)}
+.cart-modal{position:fixed;bottom:0;left:50%;transform:translateX(-50%) translateY(100%);z-index:100;width:100%;max-width:540px;background:var(--gris-sombra);border-top-left-radius:28px;border-top-right-radius:28px;padding:24px 20px 32px;max-height:85vh;display:flex;flex-direction:column;transition:transform .38s var(--spring);box-shadow:0 -10px 40px rgba(0,0,0,.25)}
 .cart-modal.on{transform:translateX(-50%) translateY(0)}
-.cart-modal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;padding-bottom:12px;border-bottom:1px solid rgba(46,59,51,.1)}
-.cart-modal-tit{font-family:var(--serif);font-size:22px;color:var(--verde)}
+.cart-modal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;padding-bottom:12px;border-bottom:1px solid rgba(58,54,56,.12)}
+.cart-modal-tit{font-family:var(--serif);font-size:20px;color:var(--tierra)}
 .cart-items-list{overflow-y:auto;max-height:320px;display:flex;flex-direction:column;gap:12px;margin-bottom:20px;padding-right:4px}
-.cart-item{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#FDFBF8;padding:12px 14px;border-radius:14px;border:1px solid rgba(46,59,51,.08)}
+.cart-item{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--blanco);padding:12px 14px;border-radius:14px;border:1px solid rgba(58,54,56,.1)}
 .cart-item-nom{font-size:14px;font-weight:600;color:var(--tinta)}
 .cart-item-precio{font-size:13px;color:var(--tinta-suave)}
 .cart-controls{display:flex;align-items:center;gap:8px}
-.btn-qty{width:28px;height:28px;border-radius:50%;background:var(--arena-clara);color:var(--tinta);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:15px;border:0;cursor:pointer}
+.btn-qty{width:28px;height:28px;border-radius:50%;background:var(--gris-sombra);border:1px solid rgba(58,54,56,.14);color:var(--tinta);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:15px;cursor:pointer;transition:background .2s}
+.btn-qty:hover{background:var(--verde-el)}
 .cart-qty{font-weight:600;font-size:14px;min-width:20px;text-align:center}
-.cart-total-box{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;padding-top:12px;border-top:1.5px solid rgba(46,59,51,.12);font-size:17px;font-weight:700;color:var(--verde)}
-.cart-input{width:100%;padding:12px 16px;border-radius:12px;border:1px solid rgba(46,59,51,.2);background:#FDFBF8;font-family:inherit;font-size:14px;margin-bottom:16px;outline:none}
-.cart-input:focus{border-color:var(--verde)}
-.btn-send-wa{width:100%;padding:16px;border-radius:999px;background:var(--wa);color:#ffffff;font-weight:600;font-size:15.5px;display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 8px 25px rgba(37,211,102,.3);text-decoration:none}
+.cart-total-box{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;padding-top:12px;border-top:1.5px solid rgba(58,54,56,.14);font-family:var(--serif);font-size:17px;font-weight:600;color:var(--tierra)}
+.cart-input{width:100%;padding:12px 16px;border-radius:12px;border:1px solid rgba(58,54,56,.2);background:var(--blanco);font-family:inherit;font-size:14px;margin-bottom:16px;outline:none}
+.cart-input:focus{border-color:var(--tierra)}
+.btn-send-wa{width:100%;padding:16px;border-radius:999px;background:var(--wa);color:#ffffff;font-family:var(--serif);font-weight:600;font-size:13px;letter-spacing:.05em;text-transform:uppercase;display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 8px 25px rgba(37,211,102,.3);text-decoration:none}
 
 /* ============================================================
    ACCESIBILIDAD
    ============================================================ */
-:focus-visible{outline:2.5px solid var(--arena);outline-offset:3px;border-radius:6px}
+:focus-visible{outline:2.5px solid var(--verde-el);outline-offset:3px;border-radius:6px}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
@@ -914,18 +937,14 @@ svg.ic{
 <header class="header" id="header">
   <div class="wrap">
     <a href="/" class="marca" aria-label="Espacio Seed, inicio">
-      <svg class="semilla" viewBox="0 0 100 100" fill="none" aria-hidden="true">
-        <path id="semilla-borde" d="M50 6 C25 26 15 51 50 94 C85 51 75 26 50 6 Z"
-              stroke="#2E3B33" stroke-width="5" stroke-linecap="round" fill="none"/>
-        <path id="semilla-hoja" d="M50 27 C38 42 42 62 50 76 C58 62 62 42 50 27 Z" fill="#C98A6B"/>
-      </svg>
-      <span class="wordmark">Espacio Seed</span>
+      <img class="logo-img" src="/images/brand/espacio-seed-blanco.png" alt="Espacio Seed">
     </a>
 
     <nav class="nav-desktop solo-desktop" aria-label="Secciones">
+      <a href="#equipo">Equipo</a>
       <a href="#servicios">Servicios</a>
-      <a href="#equipo">Nuestro equipo</a>
-      <a href="#donde">Cómo llegar</a>
+      <a href="/productos">Tienda</a>
+      <a href="#donde">Contacto</a>
       <a href="https://wa.me/5493416620018" target="_blank" rel="noopener">WhatsApp</a>
     </nav>
 
@@ -958,6 +977,48 @@ svg.ic{
     </a>
     <div class="disponibilidad" id="hero-disp">
       Callao 1281 PB, Rosario · también atendemos online
+    </div>
+  </div>
+</section>
+
+<!-- ========================= EQUIPO ========================= -->
+<section class="sec-lino" id="equipo">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <span class="kicker">Quién te acompaña</span>
+      <h2>Nos vas a reconocer al entrar.</h2>
+      <p>Medicina integrativa en Rosario: cada encuentro dura una hora para mirar tu historia completa y encontrar el origen de tus síntomas.</p>
+    </div>
+
+    <div class="equipo">
+      <article class="persona" data-reveal>
+        <div class="retrato" style="background: url('/images/eliana-david.jpg') center top/cover no-repeat; min-height: 240px; border-radius: 16px;"></div>
+        <div class="persona-info">
+          <div class="nombre">Dra. Eliana David</div>
+          <div class="rol">Médica · Medicina integrativa</div>
+          <p class="voz">Lleva las consultas de medicina integrativa, el abordaje de la piel y los tratamientos médicos: PRP y sueroterapia.</p>
+          <a class="atajo" href="/reservar?area=integrativa">Reservar con ella <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="duena" data-reveal>
+      <div>
+        <span class="kicker">La propuesta</span>
+        <h3>La verdadera salud nace desde adentro.</h3>
+      </div>
+      <div>
+        <p>Espacio Seed es un lugar de medicina integrativa dedicado a encontrar el origen de tus síntomas, no a taparlos. Miramos tu historia, tus hábitos, tu descanso y tus estudios antes de indicarte nada.</p>
+        <p>Por eso trabajamos en equipo y por eso cada encuentro dura una hora: para construir un bienestar real y duradero. Tu transformación empieza en la raíz.</p>
+        <div class="firma">
+          <svg viewBox="0 0 200 70" fill="none" aria-label="Firma">
+            <path id="firma-trazo"
+              d="M8 52 C22 18 34 14 38 30 C42 46 30 58 26 48 C22 38 44 22 58 34 C68 43 60 54 56 48 C52 42 70 24 84 34 C92 40 88 52 82 50 C74 47 92 20 112 30 C124 36 118 52 110 50 C100 47 116 22 138 28 C152 32 150 46 142 48 C134 50 148 30 168 34 C180 36 188 42 192 46"
+              stroke="#3A3638" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+          <span>Dra. Eliana David</span>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -995,19 +1056,6 @@ svg.ic{
                     <span class="prest-dur">60 min</span>
                   </span>
                   <span class="prest-ir" aria-hidden="true"><svg class="ic"><use href="#i-chevron-right"/></svg></span>
-                </a>
-              </li>
-              <li>
-                <a class="prest" href="https://wa.me/5492473452834?text=Hola%20Delfina!%20Quiero%20consultar%20por%20un%20turno%20de%20cosmetologia" target="_blank" rel="noopener">
-                  <span class="prest-txt">
-                    <b>Abordaje piel · Tratamiento cosmetológico</b>
-                    <span>Sesión 100 % personalizada para equilibrar, reparar y potenciar la piel. Con la Lic. Delfina Piccini (Coordinar por WhatsApp).</span>
-                  </span>
-                  <span class="prest-meta">
-                    <span class="prest-precio">$50.000</span>
-                    <span class="prest-dur">60 min</span>
-                  </span>
-                  <span class="prest-ir" aria-hidden="true"><svg class="ic"><use href="#i-whatsapp"/></svg></span>
                 </a>
               </li>
               <li>
@@ -1224,75 +1272,15 @@ svg.ic{
   </a>
 </div>
 
-<!-- ========================= EQUIPO ========================= -->
-<section class="sec-lino" id="equipo">
+<!-- ========================= PRODUCTOS DESTACADOS (TIENDA SEED) ========================= -->
+<section class="sec-lino" id="productos">
   <div class="wrap">
     <div class="sec-head" data-reveal>
-      <span class="kicker">Quiénes somos</span>
-      <h2>Nos vas a reconocer al entrar.</h2>
-      <p>Un equipo interdisciplinario: lo que una ve en la consulta, la otra lo trabaja en el tratamiento.</p>
-    </div>
-
-    <div class="equipo">
-      <article class="persona" data-reveal>
-        <div class="retrato" style="background: url('/images/eliana-david.jpg') center top/cover no-repeat; min-height: 280px; border-radius: 16px;"></div>
-        <div class="persona-info">
-          <div class="nombre">Dra. Eliana David</div>
-          <div class="rol">Médica · Medicina integrativa</div>
-          <p class="voz">Lleva las consultas de medicina integrativa, el abordaje de la piel y los tratamientos médicos: PRP y sueroterapia.</p>
-          <a class="atajo" href="/reservar?area=integrativa">Reservar con ella <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
-        </div>
-      </article>
-
-      <article class="persona" data-reveal>
-        <div class="retrato" style="background: url('/images/delfina-piccini.png') center top/cover no-repeat; min-height: 280px; border-radius: 16px;"></div>
-        <div class="persona-info">
-          <div class="nombre">Delfina Piccini</div>
-          <div class="rol">Licenciada · Cosmetología</div>
-          <p class="voz">Está a cargo de los tratamientos faciales, pensados según tu estilo de vida y el estado actual de tu piel.</p>
-          <a class="atajo" href="https://wa.me/5492473452834?text=Hola%20Delfina!%20Quiero%20consultar%20por%20un%20turno%20de%20cosmetologia" target="_blank" rel="noopener" style="color:var(--wa);">WhatsApp (+54 9 2473 45-2834) <svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
-        </div>
-      </article>
-
-      <article class="persona" data-reveal>
-        <!-- REEMPLAZAR por retrato real vertical (3:4), luz de ventana -->
-        <div class="retrato retrato-delfina-pr">Retrato Nutricionista (A completar)</div>
-        <div class="persona-info">
-          <div class="nombre">Nutricionista (A completar)</div>
-          <div class="rol">Licenciada · Nutrición deportiva</div>
-          <p class="voz"><!-- FRASE PENDIENTE: reemplazar por una en primera persona, dicha por ella -->Acompaña el abordaje interdisciplinario de rendimiento físico y composición corporal.</p>
-          <a class="atajo" href="/reservar?area=nutricion">Reservar <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
-        </div>
-      </article>
-    </div>
-
-    <div class="duena" data-reveal>
       <div>
-        <span class="kicker">La propuesta</span>
-        <h3>La verdadera salud nace desde adentro.</h3>
+        <img class="tienda-brand-lockup" src="/images/brand/tienda-seed-negro.png" alt="Tienda Seed">
+        <span class="kicker">Productos Destacados</span>
+        <h2>Potenciá tu bienestar desde adentro y desde afuera.</h2>
       </div>
-      <div>
-        <p>Espacio Seed es un lugar de medicina integrativa dedicado a encontrar el origen de tus síntomas, no a taparlos. Miramos tu historia, tus hábitos, tu descanso y tus estudios antes de indicarte nada.</p>
-        <p>Por eso trabajamos en equipo y por eso cada encuentro dura una hora: para construir un bienestar real y duradero. Tu transformación empieza en la raíz.</p>
-        <div class="firma">
-          <svg viewBox="0 0 200 70" fill="none" aria-label="Firma">
-            <path id="firma-trazo"
-              d="M8 52 C22 18 34 14 38 30 C42 46 30 58 26 48 C22 38 44 22 58 34 C68 43 60 54 56 48 C52 42 70 24 84 34 C92 40 88 52 82 50 C74 47 92 20 112 30 C124 36 118 52 110 50 C100 47 116 22 138 28 C152 32 150 46 142 48 C134 50 148 30 168 34 C180 36 188 42 192 46"
-              stroke="#C98A6B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-          </svg>
-          <span>Dra. Eliana David</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ========================= PRODUCTOS DESTACADOS ========================= -->
-<section class="sec-arena" id="productos">
-  <div class="wrap">
-    <div class="sec-head" data-reveal>
-      <span class="kicker">Productos Destacados</span>
-      <h2>Potenciá tu bienestar desde adentro y desde afuera.</h2>
       <p>Selección integrativa de suplementos, dermocosmética limpia y productos recomendados.</p>
     </div>
 
@@ -1484,7 +1472,7 @@ svg.ic{
     <!-- DATOS A CONFIRMAR con el consultorio antes de publicar -->
     <div class="datos" data-reveal>
       <div class="dato"><b data-contador="60" data-sufijo=" min">0</b><span>dura cada encuentro</span></div>
-      <div class="dato"><b data-contador="12" data-sufijo="">0</b><span>prestaciones</span></div>
+      <div class="dato"><b data-contador="11" data-sufijo="">0</b><span>prestaciones</span></div>
       <div class="dato"><b class="dato-txt">Online</b><span>o presencial en Rosario</span></div>
     </div>
 
@@ -1494,13 +1482,13 @@ svg.ic{
 
         <div class="mapa" data-reveal>
           <svg class="mapa-fondo" viewBox="0 0 400 170" preserveAspectRatio="none" aria-hidden="true">
-            <g stroke="rgba(46,59,51,.14)" stroke-width="1.5" fill="none">
+            <g stroke="rgba(58,54,56,.12)" stroke-width="1.5" fill="none">
               <path d="M-10 46 H410 M-10 118 H410 M74 -10 V180 M196 -10 V180 M310 -10 V180"/>
             </g>
-            <g stroke="rgba(46,59,51,.2)" stroke-width="7" fill="none" stroke-linecap="round">
+            <g stroke="rgba(58,54,56,.2)" stroke-width="7" fill="none" stroke-linecap="round">
               <path d="M-10 82 H410"/><path d="M138 -10 V180"/>
             </g>
-            <g fill="rgba(250,246,241,.5)">
+            <g fill="rgba(255,255,255,.55)">
               <rect x="16" y="10" width="44" height="26" rx="4"/><rect x="212" y="10" width="82" height="26" rx="4"/>
               <rect x="16" y="126" width="44" height="34" rx="4"/><rect x="330" y="126" width="60" height="34" rx="4"/>
               <rect x="212" y="126" width="96" height="34" rx="4"/>
@@ -1559,11 +1547,7 @@ svg.ic{
   <div class="wrap">
     <div class="pie-marca">
       <div class="marca-pie">
-        <svg class="semilla-pie" viewBox="0 0 100 100" fill="none" aria-hidden="true">
-          <path d="M50 6 C25 26 15 51 50 94 C85 51 75 26 50 6 Z" stroke="#2E3B33" stroke-width="5" stroke-linecap="round" fill="none"/>
-          <path d="M50 27 C38 42 42 62 50 76 C58 62 62 42 50 27 Z" fill="#C98A6B"/>
-        </svg>
-        Espacio Seed
+        <img src="/images/brand/espacio-seed-tagline-negro.png" alt="Espacio Seed — Salud & Bienestar">
       </div>
       <p class="pie-tagline">Medicina integrativa. Dermatología, bienestar y nutrición deportiva, en encuentros de una hora.</p>
       <div class="pie-redes">
@@ -1582,8 +1566,8 @@ svg.ic{
     <div class="pie-col solo-desktop">
       <h4>Navegación</h4>
       <ul>
-        <li><a href="#servicios">Servicios</a></li>
         <li><a href="#equipo">Nuestro equipo</a></li>
+        <li><a href="#servicios">Servicios</a></li>
         <li><a href="#resenas">Reseñas</a></li>
         <li><a href="/reservar">Reservar turno</a></li>
         <li><a href="#donde">Cómo llegar</a></li>
@@ -1620,9 +1604,9 @@ svg.ic{
 <div class="velo" id="velo"></div>
 <nav class="hoja" id="hoja" aria-label="Menú" aria-hidden="true">
   <div class="hoja-agarre"></div>
+  <a href="#equipo"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>Nuestro equipo<svg class="ic flecha" aria-hidden="true"><use href="#i-chevron-right"/></svg></a>
   <a href="#servicios"><svg class="ic" aria-hidden="true"><use href="#i-sparkles"/></svg>Servicios<svg class="ic flecha" aria-hidden="true"><use href="#i-chevron-right"/></svg></a>
   <a href="/productos"><svg class="ic" aria-hidden="true"><use href="#i-shopping-bag"/></svg>Productos & Catálogo<svg class="ic flecha" aria-hidden="true"><use href="#i-chevron-right"/></svg></a>
-  <a href="#equipo"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>Nuestro equipo<svg class="ic flecha" aria-hidden="true"><use href="#i-chevron-right"/></svg></a>
   <a href="/reservar"><svg class="ic" aria-hidden="true"><use href="#i-calendar-days"/></svg>Reservar turno<svg class="ic flecha" aria-hidden="true"><use href="#i-chevron-right"/></svg></a>
   <a href="#donde"><svg class="ic" aria-hidden="true"><use href="#i-map-pin"/></svg>Cómo llegar<svg class="ic flecha" aria-hidden="true"><use href="#i-chevron-right"/></svg></a>
 </nav>
@@ -2048,11 +2032,11 @@ svg.ic{
 
     grid.innerHTML = lista.map(function(p){
       var isSinStock = p.outOfStock || (p.stock !== undefined && p.stock <= 0);
-      var imgHtml = p.img ? '<div style="height:140px; margin:-18px -18px 12px; overflow:hidden; border-top-left-radius:var(--r-card); border-top-right-radius:var(--r-card); background:#f4eee8; display:flex; align-items:center; justify-content:center;"><img src="' + p.img + '" alt="' + p.n + '" style="max-height:100%; object-fit:contain;"></div>' : '';
+      var imgHtml = p.img ? '<div style="height:140px; margin:-18px -18px 12px; overflow:hidden; border-top-left-radius:var(--r-card); border-top-right-radius:var(--r-card); background:#F7F4F0; border-bottom:1px solid rgba(58,54,56,.07); display:flex; align-items:center; justify-content:center;"><img src="' + p.img + '" alt="' + p.n + '" style="max-height:100%; object-fit:contain;"></div>' : '';
       var stockBadgeHtml = isSinStock ? '<span class="badge-sin-stock">SIN STOCK</span>' : '';
 
       var buttonHtml = isSinStock 
-        ? '<button class="btn-add-cart disabled" disabled style="background:#EFE5DA; color:#a3a3a3; cursor:not-allowed;">Sin Stock</button>'
+        ? '<button class="btn-add-cart disabled" disabled style="background:#E6E1DC; color:#8D8689; cursor:not-allowed;">Sin Stock</button>'
         : '<button class="btn-add-cart" onclick="agregarAlCarrito(\'' + p.id + '\')"><svg class="ic" style="width:15px;height:15px;" aria-hidden="true"><use href="#i-plus"/></svg> Agregar</button>';
 
       return '<div class="prod-card" style="' + (isSinStock ? 'opacity:0.85;' : '') + '">' +

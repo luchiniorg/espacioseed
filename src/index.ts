@@ -425,7 +425,9 @@ app.get('/api/products', async (c) => {
     if (list.length === 0) {
       const existingAll = await db.select().from(schema.products);
       if (existingAll.length === 0) {
-        await db.insert(schema.products).values(INITIAL_PRODUCTS);
+        for (const prod of INITIAL_PRODUCTS) {
+          await db.insert(schema.products).values(prod);
+        }
         list = await db.select().from(schema.products).where(eq(schema.products.isVisible, true));
       }
     }
@@ -460,7 +462,9 @@ app.get('/api/admin/products', async (c) => {
     let list = await db.select().from(schema.products);
 
     if (list.length === 0) {
-      await db.insert(schema.products).values(INITIAL_PRODUCTS);
+      for (const prod of INITIAL_PRODUCTS) {
+        await db.insert(schema.products).values(prod);
+      }
       list = await db.select().from(schema.products);
     }
 

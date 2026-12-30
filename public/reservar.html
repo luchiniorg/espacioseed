@@ -5,125 +5,145 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Reservar turno | Espacio Seed</title>
 <meta name="description" content="Pedí tu turno en Espacio Seed, medicina integrativa en Rosario: elegí la prestación, el día y el horario. Te confirmamos por WhatsApp el mismo día.">
-<meta name="theme-color" content="#2E3B33">
+<meta name="theme-color" content="#3A3638">
+<link rel="icon" type="image/png" href="/images/brand/favicon.png">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/images/brand/favicon.png">
 <meta name="robots" content="noindex">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playwrite+AR:wght@300;400&family=Zalando+Sans+Expanded:wght@300;400;500;600;700&family=Zalando+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 /* ============================================================
-   ESPACIO SEED · Pantalla de reserva
-   Mismo sistema de diseño que la landing.
+   ESPACIO SEED · Pantalla de reserva (Versión clara — Suria Estudio)
    ============================================================ */
 :root{
-  --verde:#2E3B33;--arena:#C98A6B;--terracota:#8C5A3C;--salvia:#9AAE9F;
-  --lino:#FAF6F1;--arena-clara:#EFE5DA;--tinta:#232925;--tinta-media:#4A5049;
-  --tinta-suave:#6B7169;--wa:#25D366;--disponible:#7FB069;
-  --serif:'Marcellus',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;
+  --tierra:#3A3638;--tierra-2:#4B4649;--gris-sombra:#F7F4F0;--blanco:#FFFFFF;
+  --verde-el:#AFFEB0;--verde-el-h:#96F398;--lila:#CEBAFE;--vison:#998A90;
+  --amarillo:#EBFC86;--coral:#FF8271;
+  --verde:#3A3638;--arena:#AFFEB0;--terracota:#3A3638;--salvia:#776E72;
+  --lino:#F7F4F0;--arena-clara:#EFECE7;--tinta:#3A3638;--tinta-media:#544E51;
+  --tinta-suave:#776E72;--wa:#25D366;--disponible:#AFFEB0;
+  --grad-lila:linear-gradient(135deg,#F7F4F0 0%,#E9DFFE 52%,#CEBAFE 100%);
+  --grad-verde:linear-gradient(135deg,#FFFFFF 0%,#E7FEE7 55%,#AFFEB0 100%);
+  --serif:'Zalando Sans Expanded',system-ui,sans-serif;--sans:'Zalando Sans',system-ui,sans-serif;
   --ease:cubic-bezier(.2,.7,.2,1);--spring:cubic-bezier(.34,1.56,.64,1);
   --safe-b:env(safe-area-inset-bottom,0px);
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 body{
-  font-family:var(--sans);font-weight:300;font-size:16px;line-height:1.6;
-  background:var(--verde);color:var(--tinta);
+  font-family:var(--sans);font-weight:400;font-size:16px;line-height:1.6;
+  background:var(--gris-sombra);color:var(--tinta);
   -webkit-font-smoothing:antialiased;overflow-x:hidden;
 }
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-a{color:var(--terracota);text-decoration:none}
-h1,h2,h3,.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;line-height:1.15}
+a{color:var(--tierra);text-decoration:none}
+h1,h2,h3,.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;line-height:1.15}
 svg.ic{
   flex:none;fill:none;stroke:currentColor;stroke-width:1.5;
   stroke-linecap:round;stroke-linejoin:round;width:20px;height:20px;
 }
-:focus-visible{outline:2.5px solid var(--arena);outline-offset:3px;border-radius:8px}
+:focus-visible{outline:2.5px solid var(--verde-el);outline-offset:3px;border-radius:8px}
 
-/* --- Cabecera --- */
+/* --- Cabecera Tierra húmeda #3A3638 --- */
 .cab{
-  position:sticky;top:0;z-index:40;background:var(--verde);
+  position:sticky;top:0;z-index:40;background:var(--tierra);
   padding:14px 20px;display:flex;align-items:center;gap:14px;
-  border-bottom:1px solid rgba(253,251,248,.1);
+  border-bottom:1px solid rgba(247,244,240,.12);
 }
 .volver{
   width:38px;height:38px;border-radius:999px;flex:none;
-  background:rgba(253,251,248,.1);color:#FDFBF8;
+  background:rgba(247,244,240,.14);color:var(--blanco);
   display:flex;align-items:center;justify-content:center;
-  transition:transform .18s var(--ease),background .2s;
+  transition:transform .18s var(--ease),background .2s,color .2s;
 }
 .volver:active{transform:scale(.93)}
-.volver:hover{background:rgba(253,251,248,.18)}
-.cab-tit{font-family:var(--serif);font-size:19px;color:#FDFBF8;line-height:1}
-.cab-sub{font-size:12px;color:var(--salvia);margin-top:3px}
+.volver:hover{background:var(--verde-el);color:var(--tierra)}
+.cab-tit{font-family:var(--serif);font-size:17px;font-weight:500;color:var(--blanco);line-height:1.1}
+.cab-sub{font-size:12px;color:rgba(247,244,240,.72);margin-top:3px}
+.cab-logo{margin-left:auto;height:24px;width:auto;object-fit:contain;display:none}
+
+/* --- Progreso --- */
+.progreso{padding:18px 20px 0}
+.pasos{display:flex;gap:8px;margin-bottom:8px}
+.pasos i{flex:1;height:4px;border-radius:99px;background:rgba(58,54,56,.14);transition:background .3s var(--ease)}
+.pasos i.on{background:var(--tierra)}
+.paso-txt{font-family:var(--serif);font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--tinta-media)}
 
 /* --- Contenedor de pasos --- */
 .escena,.progreso{max-width:620px;margin:0 auto;width:100%;transition:max-width .35s var(--ease)}
 .escena.ancho-cal,.progreso.ancho-cal{max-width:980px}
-.escena{padding:22px 20px 140px}
+.escena{padding:20px 20px 145px}
 .paso{display:none}
 .paso.activo{display:block}
-.paso h2{font-size:26px;color:#FDFBF8;margin-bottom:6px;text-wrap:balance}
-.paso .bajada{font-size:14px;color:var(--salvia);margin-bottom:22px}
+.paso h2{font-size:24px;font-weight:500;color:var(--tierra);margin-bottom:8px;text-wrap:balance}
+.paso .bajada{font-size:14.5px;color:var(--tinta-suave);margin-bottom:22px}
 
 /* --- Tarjetas de profesional --- */
 .pros{display:flex;flex-direction:column;gap:11px}
 .pro{
   width:100%;display:flex;gap:13px;align-items:center;text-align:left;
-  padding:15px;border-radius:18px;
-  background:rgba(253,251,248,.04);border:1.5px solid rgba(253,251,248,.16);
-  transition:background .24s var(--ease),border-color .24s var(--ease),opacity .24s var(--ease);
+  padding:16px;border-radius:18px;
+  background:var(--blanco);border:1.5px solid rgba(58,54,56,.14);
+  transition:background .24s var(--ease),border-color .24s var(--ease),opacity .24s var(--ease),box-shadow .24s var(--ease);
 }
-.pros.elegido .pro{opacity:.5}
-.pros .pro.on,.pros.elegido .pro.on{background:rgba(253,251,248,.08);border-color:var(--arena);opacity:1}
+.pro:hover{border-color:var(--tierra)}
+.pros.elegido .pro{opacity:.6}
+.pros .pro.on,.pros.elegido .pro.on{
+  background:var(--tierra);border-color:var(--tierra);opacity:1;
+  box-shadow:0 10px 26px rgba(58,54,56,.16);
+}
 .pro-foto{
-  width:52px;height:52px;flex:none;border-radius:999px;
+  width:50px;height:50px;flex:none;border-radius:14px;
   display:flex;align-items:center;justify-content:center;
-  font-family:var(--serif);font-size:19px;color:rgba(46,59,51,.6);
+  color:var(--tierra);
 }
-.pro-foto.piel{background:linear-gradient(160deg,#DDCDBE,#C4AE9C)}
-.pro-foto.integrativa{background:linear-gradient(160deg,#E4D8CB,#CFC0AE)}
-.pro-foto.nutricion{background:linear-gradient(160deg,#D3DCD4,#B4C2B6)}
+.pro-foto.piel{background:var(--lila)}
+.pro-foto.integrativa{background:var(--verde-el)}
+.pro-foto.nutricion{background:var(--amarillo)}
 .pro-txt{min-width:0}
-.pro-nom{display:block;font-weight:600;font-size:16px;color:#FDFBF8;margin-bottom:3px}
-.pro-det{display:block;font-size:12.5px;line-height:1.35;color:var(--salvia)}
+.pro-nom{display:block;font-family:var(--serif);font-weight:500;font-size:15px;color:var(--tierra);margin-bottom:3px}
+.pro-det{display:block;font-size:12.5px;line-height:1.35;color:var(--tinta-suave)}
+.pro.on .pro-nom{color:var(--blanco)}
+.pro.on .pro-det{color:rgba(247,244,240,.78)}
 .pro-check{
   margin-left:auto;flex:none;width:24px;height:24px;border-radius:999px;
   display:flex;align-items:center;justify-content:center;
-  border:1px solid rgba(253,251,248,.3);color:transparent;
+  border:1.5px solid rgba(58,54,56,.25);color:transparent;
   transition:background .24s,border-color .24s,color .18s;
 }
-.pro.on .pro-check{background:var(--arena);border-color:var(--arena);color:var(--verde)}
+.pro.on .pro-check{background:var(--verde-el);border-color:var(--verde-el);color:var(--tierra)}
 .pro-check .ic{width:13px;height:13px;stroke-width:2.5}
 
 /* --- Servicios --- */
-.servicios-lista{display:flex;flex-direction:column;gap:9px;margin-top:16px}
+.servicios-lista{display:flex;flex-direction:column;gap:9px;margin-top:14px}
 .op{
   display:flex;align-items:center;justify-content:space-between;gap:14px;
   text-align:left;width:100%;
-  background:rgba(253,251,248,.05);border:1.5px solid rgba(253,251,248,.12);
+  background:var(--blanco);border:1.5px solid rgba(58,54,56,.14);
   border-radius:16px;padding:15px 17px;
-  transition:background .2s,border-color .2s,transform .18s var(--ease);
+  transition:background .2s,border-color .2s,transform .18s var(--ease),box-shadow .2s;
 }
+.op:hover{border-color:var(--tierra)}
 .op:active{transform:scale(.985)}
-.op-nom{font-weight:500;font-size:14.5px;line-height:1.35;color:rgba(253,251,248,.88)}
+.op-nom{font-weight:500;font-size:14.5px;line-height:1.35;color:var(--tierra)}
 .op-meta{
-  flex:none;font-weight:600;font-size:13px;line-height:1.3;
-  color:var(--salvia);text-align:right;white-space:nowrap;
+  flex:none;font-family:var(--serif);font-weight:600;font-size:12.5px;line-height:1.3;
+  color:var(--tinta-suave);text-align:right;white-space:nowrap;
 }
-.op.on{background:rgba(201,138,107,.18);border-color:var(--arena)}
-.op.on .op-nom{color:#FDFBF8;font-weight:600}
-.op.on .op-meta{color:var(--arena)}
+.op.on{background:var(--grad-verde);border-color:var(--tierra);box-shadow:0 6px 18px rgba(58,54,56,.08)}
+.op.on .op-nom{color:var(--tierra);font-weight:600}
+.op.on .op-meta{color:var(--tierra)}
 .op-nota{
-  margin-top:14px;padding-left:12px;border-left:2px solid rgba(201,138,107,.5);
-  font-size:12.5px;line-height:1.55;color:var(--salvia);
+  margin-top:14px;padding:10px 14px;border-left:3px solid var(--lila);background:var(--blanco);border-radius:0 12px 12px 0;
+  font-size:12.5px;line-height:1.55;color:var(--tinta-media);
 }
-.aviso-valores{margin-top:18px;font-size:12px;line-height:1.5;color:var(--salvia);opacity:.85}
+.aviso-valores{margin-top:18px;font-size:12px;line-height:1.5;color:var(--tinta-suave)}
 .rotulo{
-  display:block;font-weight:600;font-size:11px;letter-spacing:.13em;
-  text-transform:uppercase;color:var(--arena);margin:26px 0 12px;
+  display:block;font-family:var(--serif);font-weight:600;font-size:10.5px;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--tinta-suave);margin:26px 0 12px;
 }
 
 /* --- Tira de días --- */
@@ -134,132 +154,143 @@ svg.ic{
 }
 .dias::-webkit-scrollbar{display:none}
 .dia{
-  flex:none;width:62px;padding:12px 0;border-radius:16px;scroll-snap-align:start;
-  background:rgba(253,251,248,.05);border:1.5px solid transparent;
+  flex:none;width:64px;padding:12px 0;border-radius:16px;scroll-snap-align:start;
+  background:var(--blanco);border:1.5px solid rgba(58,54,56,.14);
   text-align:center;transition:background .2s,border-color .2s,transform .18s var(--ease);
 }
+.dia:hover:not(:disabled){border-color:var(--tierra)}
 .dia:active{transform:scale(.96)}
-.dia .d{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--salvia)}
-.dia .n{display:block;font-family:var(--serif);font-size:22px;color:#FDFBF8;margin:5px 0 2px}
-.dia .m{display:block;font-size:10.5px;color:var(--salvia)}
-.dia.on{background:rgba(253,251,248,.1);border-color:var(--arena)}
-.dia.sin{opacity:.34}
+.dia .d{display:block;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta-suave)}
+.dia .n{display:block;font-family:var(--serif);font-weight:500;font-size:20px;color:var(--tierra);margin:5px 0 2px}
+.dia .m{display:block;font-size:10.5px;color:var(--tinta-suave)}
+.dia.on{background:var(--tierra);border-color:var(--tierra)}
+.dia.on .d,.dia.on .m{color:rgba(247,244,240,.75)}
+.dia.on .n{color:var(--verde-el)}
+.dia.sin{opacity:.35;background:rgba(58,54,56,.05)}
 
 /* --- Grilla de horarios --- */
 .horarios{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:9px;margin-top:16px}
 .hora{
   min-height:48px;border-radius:14px;
-  background:rgba(253,251,248,.06);border:1.5px solid transparent;
-  font-weight:500;font-size:15px;color:#FDFBF8;
+  background:var(--blanco);border:1.5px solid rgba(58,54,56,.14);
+  font-family:var(--serif);font-weight:500;font-size:14px;color:var(--tierra);
   transition:background .2s,border-color .2s,transform .18s var(--ease);
 }
+.hora:hover{border-color:var(--tierra)}
 .hora:active{transform:scale(.95)}
-.hora.on{background:var(--arena);border-color:var(--arena);color:var(--verde);font-weight:700}
+.hora.on{background:var(--verde-el);border-color:var(--tierra);color:var(--tierra);font-weight:700}
 .vacio{
-  border:1px dashed rgba(253,251,248,.22);border-radius:16px;padding:22px;
-  text-align:center;font-size:14px;color:var(--salvia);margin-top:16px;
+  border:1.5px dashed rgba(58,54,56,.25);border-radius:16px;padding:22px;
+  text-align:center;font-size:14px;color:var(--tinta-suave);margin-top:16px;
 }
 
 /* --- Formulario --- */
 .campos{display:flex;flex-direction:column;gap:14px}
 .campo-grupo{position:relative}
 .campo-grupo label{
-  display:block;font-weight:600;font-size:11px;letter-spacing:.1em;
-  text-transform:uppercase;color:var(--salvia);margin-bottom:8px;
+  display:block;font-family:var(--serif);font-weight:600;font-size:10.5px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--tinta-media);margin-bottom:8px;
 }
 .campo{
   width:100%;min-height:54px;border-radius:15px;
-  background:rgba(253,251,248,.07);border:1.5px solid rgba(253,251,248,.18);
-  padding:15px 16px 15px 46px;color:#FDFBF8;
+  background:var(--blanco);border:1.5px solid rgba(58,54,56,.18);
+  padding:15px 16px 15px 46px;color:var(--tierra);
   font-family:var(--sans);font-size:16px;font-weight:400;
-  transition:border-color .22s,background .22s;
+  transition:border-color .22s,box-shadow .22s;
 }
-.campo::placeholder{color:rgba(183,195,184,.6)}
-.campo:focus{outline:none;border-color:var(--arena);background:rgba(253,251,248,.11)}
+.campo::placeholder{color:var(--vison)}
+.campo:focus{outline:none;border-color:var(--tierra);box-shadow:0 0 0 3px rgba(175,254,176,.5)}
 .campo-ic{
   position:absolute;left:15px;bottom:17px;width:19px;height:19px;
-  color:var(--salvia);pointer-events:none;
+  color:var(--vison);pointer-events:none;
 }
-.campo.error{border-color:#D98B7B}
+.campo.error{border-color:var(--coral);box-shadow:0 0 0 3px rgba(255,130,113,.25)}
 .fila{display:flex;gap:12px}
 .fila > *{flex:1}
 .error-msg{
   display:none;align-items:center;gap:7px;
-  font-size:12.5px;color:#EBB6A8;margin-top:7px;
+  font-size:12.5px;font-weight:600;color:#9B2C20;margin-top:7px;
 }
 .error-msg.on{display:flex}
 
-/* --- Resumen --- */
+/* --- Resumen (gradiente Lila del manual) --- */
 .resumen{
-  background:rgba(253,251,248,.06);border:1px solid rgba(253,251,248,.14);
+  background:var(--grad-lila);border:1.5px solid var(--tierra);
   border-radius:20px;padding:18px 20px;margin-bottom:22px;
 }
-.resumen-fila{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;color:#FDFBF8}
-.resumen-fila + .resumen-fila{margin-top:13px;padding-top:13px;border-top:1px solid rgba(253,251,248,.1)}
-.resumen-fila .ic{width:18px;height:18px;color:var(--arena);margin-top:2px}
-.resumen-fila span{display:block;font-size:12px;color:var(--salvia);margin-top:2px}
-.editar{margin-left:auto;font-size:12.5px;font-weight:600;color:var(--arena);flex:none}
+.resumen-fila{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;font-weight:500;color:var(--tierra)}
+.resumen-fila + .resumen-fila{margin-top:13px;padding-top:13px;border-top:1px solid rgba(58,54,56,.14)}
+.resumen-fila .ic{width:18px;height:18px;color:var(--tierra);margin-top:2px}
+.resumen-fila span{display:block;font-size:12px;font-weight:400;color:var(--tinta-media);margin-top:2px}
+.editar{margin-left:auto;font-size:12.5px;font-weight:600;color:var(--tierra);flex:none}
 
 /* --- Pie de acción fijo --- */
 .pie-accion{
   position:fixed;left:0;right:0;bottom:0;z-index:50;
-  padding:14px 20px calc(14px + var(--safe-b));
-  background:linear-gradient(to top,var(--verde) 62%,rgba(46,59,51,0));
+  padding:16px 20px calc(14px + var(--safe-b));
+  background:linear-gradient(to top,var(--gris-sombra) 68%,rgba(247,244,240,0));
 }
 .pie-accion-in{max-width:620px;margin:0 auto;display:flex;align-items:center;gap:11px}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:9px;
-  min-height:56px;padding:16px 26px;border-radius:999px;
-  font-family:var(--sans);font-weight:600;font-size:16px;line-height:1;
-  transition:transform .18s var(--ease),opacity .22s,box-shadow .18s;
+  min-height:54px;padding:15px 26px;border-radius:999px;
+  font-family:var(--serif);font-weight:600;font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;line-height:1;
+  transition:transform .18s var(--ease),opacity .22s,box-shadow .18s,background .2s;
 }
 .btn:active{transform:scale(.97)}
-.btn-claro{background:#FDFBF8;color:var(--verde);flex:1;box-shadow:0 8px 26px rgba(0,0,0,.22)}
-.btn[disabled]{opacity:.4;pointer-events:none}
-.btn .ic{width:19px;height:19px}
+.btn-claro{background:var(--verde-el);color:var(--tierra);border:1.5px solid var(--tierra);flex:1;box-shadow:0 8px 24px rgba(58,54,56,.16)}
+.btn-claro:hover{background:var(--verde-el-h)}
+.btn[disabled]{background:#E7E3DF;color:var(--tinta-suave);border-color:rgba(58,54,56,.18);box-shadow:none;pointer-events:none}
+.btn .ic{width:18px;height:18px}
 .wa-mini{
-  width:56px;height:56px;flex:none;border-radius:999px;background:var(--wa);
+  width:54px;height:54px;flex:none;border-radius:999px;background:var(--wa);
   display:flex;align-items:center;justify-content:center;color:#fff;
-  transition:transform .18s var(--ease);
+  transition:transform .18s var(--ease);box-shadow:0 6px 18px rgba(37,211,102,.28);
 }
 .wa-mini:active{transform:scale(.94)}
-.wa-mini .ic{width:26px;height:26px}
+.wa-mini .ic{width:25px;height:25px}
 .wa-mini.ancho{
   flex:1;width:auto;gap:10px;padding:0 22px;
-  font-weight:600;font-size:16px;box-shadow:0 8px 26px rgba(37,211,102,.3);
+  font-family:var(--serif);font-weight:600;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;
+  box-shadow:0 8px 26px rgba(37,211,102,.3);
 }
-.wa-mini.ancho .ic{width:22px;height:22px}
+.wa-mini.ancho .ic{width:21px;height:21px}
 .nota-pie{
   max-width:620px;margin:10px auto 0;text-align:center;
-  font-size:11.5px;line-height:1.5;color:var(--salvia);
+  font-size:11.5px;line-height:1.5;color:var(--tinta-suave);
 }
 
 /* --- Confirmación --- */
 .listo{text-align:center;padding:20px 0}
 .tilde{
   width:88px;height:88px;margin:0 auto 24px;border-radius:999px;
-  background:rgba(127,176,105,.16);display:flex;align-items:center;justify-content:center;
+  background:var(--verde-el);border:2px solid var(--tierra);display:flex;align-items:center;justify-content:center;
 }
-.tilde svg{width:44px;height:44px;color:var(--disponible);stroke-width:2}
+.tilde svg{width:42px;height:42px;color:var(--tierra);stroke-width:2.2}
 .listo h2{margin-bottom:10px}
-.listo > p{font-size:15px;color:var(--salvia);margin-bottom:26px;text-wrap:pretty}
+.listo > p{font-size:15px;color:var(--tinta-media);margin-bottom:26px;text-wrap:pretty}
 
 /* --- Aviso de estado --- */
 .aviso{
   display:flex;gap:11px;align-items:flex-start;
-  background:rgba(201,138,107,.14);border:1px solid rgba(201,138,107,.35);
+  background:var(--blanco);border:1.5px solid rgba(58,54,56,.16);
   border-radius:16px;padding:14px 16px;margin-top:20px;
-  font-size:13px;line-height:1.55;color:rgba(253,251,248,.86);
+  font-size:13px;line-height:1.55;color:var(--tinta-media);
 }
-.aviso .ic{width:18px;height:18px;color:var(--arena);margin-top:1px}
+.aviso .ic{width:18px;height:18px;color:var(--tierra);margin-top:1px}
 
+@media (min-width:640px){
+  .cab-logo{display:block}
+}
 @media (min-width:900px){
   /* La cabecera se alinea con la columna de contenido */
-  .cab{padding:18px max(20px,calc(50% - 340px))}
-  .cab-tit{font-size:22px}
+  .cab{padding:16px max(20px,calc(50% - 340px))}
+  .cab-tit{font-size:19px}
+  .cab-logo{height:28px}
   .progreso,.escena,.pie-accion-in,.nota-pie{max-width:680px}
-  .escena{padding:32px 20px 150px}
-  .paso h2{font-size:34px}
+  .progreso.ancho-cal,.escena.ancho-cal{max-width:980px}
+  .escena{padding:28px 20px 150px}
+  .paso h2{font-size:30px}
   .horarios{grid-template-columns:repeat(auto-fill,minmax(100px,1fr))}
 }
 @media (prefers-reduced-motion:reduce){
@@ -296,6 +327,7 @@ svg.ic{
     <div class="cab-tit">Reservar turno</div>
     <div class="cab-sub" id="cab-sub">Espacio Seed · Callao 1281 PB, Rosario</div>
   </div>
+  <img class="cab-logo" src="/images/brand/espacio-seed-blanco.png" alt="Espacio Seed">
 </header>
 
 <div class="progreso">
@@ -464,7 +496,6 @@ svg.ic{
   var CATALOGO = {
     piel: [
       { id:'piel-primer-encuentro', n:'Abordaje piel · Primer encuentro', dur:'60 min', precio:'$50.000', calSlug:'elidavid/inicial' },
-      { id:'piel-cosmetologico', n:'Abordaje piel · Tratamiento cosmetológico (Lic. Delfina Piccini)', dur:'60 min', precio:'$50.000', waDirect:'https://wa.me/5492473452834?text=Hola%20Delfina!%20Quiero%20consultar%20por%20un%20turno%20de%20cosmetologia' },
       { id:'piel-medico', n:'Abordaje piel · Tratamiento médico', dur:'60 min', precio:'$90.000', calSlug:'elidavid/inicial' },
       { id:'suero-facial', n:'Sueroterapia + tratamiento facial', dur:'60 min', precio:'$160.000', calSlug:'elidavid/sueroterapia' }
     ],
@@ -685,25 +716,7 @@ svg.ic{
       var estBox = $('#estatico-paso2');
       var escena = $('.escena');
       var progreso = $('.progreso');
-      if (estado.waDirect) {
-        if (escena) escena.classList.remove('ancho-cal');
-        if (progreso) progreso.classList.remove('ancho-cal');
-        estBox.style.display = 'none';
-        calBox.style.display = 'block';
-        $('#paso-2-titulo').textContent = 'Contacto directo por WhatsApp';
-        $('#paso-2-bajada').textContent = 'Los turnos de Cosmetología con la Lic. Delfina Piccini se acuerdan directamente por mensaje.';
-        calBox.innerHTML = '<div style="text-align:center; padding:2.5rem 1.5rem; background:rgba(253,251,248,0.06); border:1.5px solid rgba(201,138,107,0.3); border-radius:24px; color:#FDFBF8; max-width:600px; margin:0 auto;">' +
-          '<div style="width:96px; height:96px; margin:0 auto 1.25rem; border-radius:50%; overflow:hidden; border:3px solid #C98A6B; box-shadow:0 8px 20px rgba(0,0,0,0.3);">' +
-            '<img src="/images/delfina-piccini.png" alt="Lic. Delfina Piccini" style="width:100%; height:100%; object-fit:cover;">' +
-          '</div>' +
-          '<h3 style="font-family:var(--serif); font-size:1.8rem; margin-bottom:0.4rem; color:#FDFBF8;">Lic. Delfina Piccini</h3>' +
-          '<p style="color:var(--salvia); font-size:0.95rem; margin-bottom:1.75rem; line-height:1.5;">Escribile directamente a su WhatsApp para consultar disponibilidad y acordar el día y horario de tu tratamiento cosmetológico.</p>' +
-          '<a href="' + estado.waDirect + '" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; justify-content:center; gap:0.6rem; background:#25D366; color:#ffffff; padding:1rem 2rem; border-radius:50px; font-weight:600; text-decoration:none; font-size:1.05rem; box-shadow:0 8px 25px rgba(37,211,102,0.35);">' +
-            '<svg class="ic" style="width:24px; height:24px; fill:currentColor;"><use href="#i-whatsapp"/></svg>' +
-            'Enviar mensaje a Delfina (+54 9 2473 45-2834)' +
-          '</a>' +
-        '</div>';
-      } else if (estado.calSlug) {
+      if (estado.calSlug) {
         if (escena) escena.classList.add('ancho-cal');
         if (progreso) progreso.classList.add('ancho-cal');
         estBox.style.display = 'none';
